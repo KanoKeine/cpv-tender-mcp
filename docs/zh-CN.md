@@ -2,6 +2,10 @@
 
 这个工具把欧盟采购分类、校验位和招标检索式放在本机。离线版不需要账号，默认不联网。采购分类有英、德、西、法、意、荷、波、葡 8 种文字。搜索时使用所选语言或英语。中文提问可以先请助手翻译关键词。
 
+## 按语种找标段
+
+[翻译标段筛选器](https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/lot-finder-v1.0.0) 是独立的中英文 HTML 文件，无需安装 MCP 客户端。可在 2026 年 12 月 29 日的 32 个样例标段中筛选工作语种，按时区核对提问和投标时间，勾选后导出 CSV 和日历。工期试算可独立使用。公告会有更正，参与前请核对采购方文件。
+
 ## 试一次学校餐饮
 
 支持 MCPB 的客户端可以打开[离线扩展](https://github.com/KanoKeine/cpv-tender-mcp/releases/download/v1.0.0/cpv-tender-kit.mcpb)。这是未签名的开源安装包。还可以解压[便携版](https://github.com/KanoKeine/cpv-tender-mcp/releases/download/v1.0.0/cpv-tender-kit-portable.zip)，用 Node.js 22.14 或更新版本运行。便携版无需安装 npm 依赖。客户端配置见[英文主页](../README.md)。
