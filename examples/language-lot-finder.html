@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-O4B8Bl5mmmP5WJSvSLAFjm/sRug3s/w9vd768d3H/5s='; style-src 'sha256-klfP0/m8CjPKGOxJcRMAYP5ppxzGQcC6/6f48urURJM='; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Language Lot Finder · EU translation & interpreting tenders</title>
+<style>*{box-sizing:border-box}
+:root{--s:#00574f;--mint:#e8f3ec;--ink:#162e32;--paper:#f5f5ef;--edge:#d7dfd8;--grey:#435c60;--gold:#f9d77d;--rust:#944116}
+html{scroll-padding-top:1.5rem}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft Yahei",sans-serif;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit;min-width:0}
+a{color:var(--s);text-decoration-thickness:1px;text-underline-offset:3px;font-weight:650;overflow-wrap:anywhere}
+a:hover{color:#a34413}
+button{border:1px solid #becdc4;padding:.45rem .8rem;background:white;border-radius:8px;font-size:14px;cursor:pointer;font-weight:620;line-height:1.36}
+button:hover:not(:disabled),button[aria-pressed=true]{background:var(--mint);border-color:var(--s)}
+button:disabled{opacity:.58;cursor:default}
+button.primary{color:white;background:var(--s);border-color:var(--s)}
+button.primary:hover:not(:disabled){color:white;background:#003e38}
+input,select{border:1px solid #b9c9c0;padding:0 10px;height:44px;display:block;background:#fff;border-radius:8px;width:100%;font-weight:450;font-size:15px;line-height:1.25}
+input:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #5484c5;outline-offset:3px}
+label{font-size:13px;font-weight:650;display:block;min-width:0}
+label>span{display:block;margin-bottom:6px}
+header{background:white;border-bottom:1px solid var(--edge)}
+.inner{max-width:1200px;padding:0 36px;margin:auto}
+.bar,.brand,nav,.lead,.key,.label,.advisory,.tweaks,.tries,.pairs,.pairs label,.overview,.ancestry,.pickrow,.sources,.intro,.info,.lotname{display:flex;align-items:center}
+.bar,.lead,.tweaks,.overview,.ancestry,.intro,.info{justify-content:space-between}
+.bar{min-height:74px;gap:20px}
+.brand{gap:10px;line-height:1.25;font-weight:700;letter-spacing:-.3px}
+.brand small{display:block;font-size:10px;letter-spacing:1.5px;font-weight:650;color:var(--grey);margin-top:3px}
+nav{gap:24px;font-size:14px}
+nav a{text-decoration:none}
+h1,h2,h3,p{margin:0}
+.lead{padding:43px 0 26px;gap:22px}
+.label,.eye{font-size:11.5px;letter-spacing:1.6px;font-weight:720;color:var(--s)}
+.label{gap:10px}
+.label b{display:inline-block;border-radius:4px;background:var(--s);color:white;padding:3px 7px}
+h1{font:normal clamp(36px,4.75vw,60px)/1.12 Georgia,"Songti SC",serif;letter-spacing:-2px;margin:13px 0 10px}
+:lang(zh-CN) h1{letter-spacing:0;font-weight:620}
+.lead p{font-size:17px;color:var(--grey);max-width:660px}
+.key{gap:14px;border-left:1px solid #bacdc7;padding-left:25px;flex:none}
+.key strong{font:normal 62px/1 Georgia,serif;color:var(--s);letter-spacing:-4px}
+.key span{display:block;color:var(--grey);font-size:13px}
+.advisory{gap:10px;background:#fcf0ce;border:1px solid #f1dc9b;border-radius:10px;padding:12px 16px;font-size:14px;color:#58410e;line-height:1.5}
+.advisory svg{flex:none}
+.advisory a{flex:none;margin-left:auto}
+.filters,.pick,.paid,#plan,article,#empty{background:#fff;border:1px solid var(--edge);border-radius:15px;padding:22px}
+.filters{margin-top:18px}
+.inputs{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.06fr;gap:15px}
+.tweaks{gap:10px;margin-top:14px;flex-wrap:wrap}
+.tries,.pairs,.sources{gap:9px;flex-wrap:wrap}
+.tries span,.minimal,.tries button{color:var(--grey);font-size:13px}
+.tries button{border-radius:16px;padding:5px 10px;background:#f7f9f6;font-weight:500}
+button.minimal{border-color:transparent;text-decoration:underline;text-underline-offset:3px}
+.overview{gap:14px;margin:30px 0 15px;flex-wrap:wrap}
+h2{font-size:22px;letter-spacing:-.5px;font-weight:650;line-height:1.25}
+.pairs{gap:20px}
+.pairs label{gap:8px}
+.pairs select{width:auto;max-width:210px;padding:0 8px;height:36px;font-size:14px}
+.pairs label>span{margin:0;color:var(--grey)}
+.columns{display:grid;grid-template-columns:minmax(0,1fr) 302px;gap:21px;align-items:start}
+#results,aside{display:grid;gap:16px}
+article{padding:23px 24px;min-width:0}
+.ancestry{gap:12px;flex-wrap:wrap;text-transform:uppercase;color:var(--grey);font-size:12px;letter-spacing:.8px;font-weight:650}
+.ancestry a{letter-spacing:0;text-transform:none;font-size:13px}
+article h3,.paid h3{font:normal 26px/1.15 Georgia,"Songti SC",serif;letter-spacing:-.35px;margin:9px 0}
+.by{font-size:14px;color:var(--grey);margin-bottom:16px}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.dates>div{background:#eef4ee;padding:11px 14px;color:var(--s)}
+.dates>div:first-child{border-radius:10px 0 0 10px}
+.dates>div:last-child{border-radius:0 10px 10px 0}
+.dates>div.near{background:#fff0db;color:var(--rust)}
+.dates>div.over{background:#f0f1ee;color:#526269}
+.dates small,.dates b,.dates time{display:block}
+.dates small{font-size:12px;line-height:1.4;font-weight:650}
+.dates b{font-size:17px;margin:4px 0 1px}
+.dates time{font-size:13px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.guidance{display:block;color:var(--grey);font-size:14px;line-height:1.5;margin:13px 0 15px}
+.lotlist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lotname{gap:10px;border:1px solid var(--edge);padding:9px 12px;border-radius:9px;cursor:pointer;font-size:14px;line-height:1.35;font-weight:550;overflow-wrap:anywhere}
+.lotname:has(:checked){background:var(--mint);border-color:#27816f;color:var(--s)}
+.lotname:hover{border-color:#78a59c}
+.lotname input{height:18px;width:18px;margin:0;flex:none;accent-color:var(--s)}
+.lotname span{margin:0}
+.lotname small{display:block;color:var(--grey);font:11px/1.5 ui-monospace,Consolas,monospace;margin-top:4px}
+.info{gap:12px;margin-top:17px;flex-wrap:wrap}
+.info a{font-size:14px}
+.info button{font-size:13px}
+.pick,.paid{padding:20px}
+.pick{border-top:4px solid var(--s)}
+.pick h2{margin:8px 0;font-size:23px}
+#selinfo{font-size:13.5px;color:var(--grey)}
+.pickrow{gap:9px;justify-content:space-between;margin-top:16px}
+.pickrow button:first-child{flex:1}
+.pick>button{display:block;width:100%;margin-top:9px;padding:10px}
+#only{border:0;color:var(--s)}
+.fine,#exportNote{font-size:13px;color:var(--grey);line-height:1.5;margin-top:12px;overflow-wrap:anywhere}
+#exportNote:empty{margin:0}
+.paid{background:#153f3e;color:#fff;border:0}
+.paid .eye,.paid a{color:var(--gold)}
+.paid h3{font-size:24px}
+.paid p{font-size:14px;color:#f1f8f7}
+.paid a{display:inline-block;margin-top:15px;font-size:14px}
+.paid p.fine{color:#d1e4dc;font-size:12.5px}
+#empty{font-size:17px;text-align:center;padding:36px 18px}
+#plan{margin:32px 0 40px;padding:28px}
+.intro{gap:24px;margin-bottom:22px}
+.intro h2{margin-top:6px}
+.intro p{color:var(--grey);max-width:540px;font-size:14px}
+.numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end}
+#capacity{margin-top:16px;display:block;padding:14px 18px;border-radius:10px;background:var(--mint);font-size:15px;color:var(--s);font-weight:610}
+#capacity.low{background:#fff0db;color:var(--rust)}
+footer{border-top:1px solid #c8d2c9;padding:24px 0 58px}
+footer h2{font-size:18px}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin:12px 0 16px;color:var(--grey);font-size:14px}
+.sources{gap:20px;font-size:14px}
+details{margin-top:20px;font-size:13px;color:var(--grey)}
+summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:960px){.inner{padding:0 22px}.inputs,.numbers{grid-template-columns:1fr 1fr}.key{display:none}.intro{display:block}.intro p{margin-top:6px;max-width:680px}.lotlist{grid-template-columns:1fr}.columns{grid-template-columns:minmax(0,1fr) 260px;gap:16px}.notes{grid-template-columns:1fr;gap:10px}.dates{grid-template-columns:1fr}.dates>div:first-child{border-radius:10px 10px 0 0}.dates>div:last-child{border-radius:0 0 10px 10px}.dates b{display:inline-block;margin-right:10px}.dates time{display:inline-block}}
+@media(max-width:745px){.columns{grid-template-columns:1fr}.columns aside{grid-row:1;grid-template-columns:1fr 1fr;align-items:start}.inner{padding:0 17px}.lead{padding:29px 0 20px}.advisory{display:block}.advisory svg{display:none}.advisory a{display:block;margin-top:5px}.lead p{font-size:16px}.pairs{gap:12px}.pairs label{flex-direction:column;align-items:flex-start;gap:3px}.pairs select{max-width:100%;font-size:14px}.overview{margin-top:22px}.overview h2{width:100%}#plan,.filters,.pick,.paid,article{padding:18px}.lotlist,.dates{grid-template-columns:1fr 1fr}.dates>div:first-child,.dates>div:last-child{border-radius:6px}.dates b,.dates time{display:block}.bar{gap:8px;min-height:66px}.brand{font-size:15px}.brand small{font-size:9px}nav a{display:none}.tries{gap:6px}.columns>div{min-width:0}.sources{gap:12px}.label{letter-spacing:.9px}.label span{font-size:10.5px}input,select{font-size:16px}}
+@media(max-width:590px){.columns aside{display:contents}.columns{display:flex;flex-direction:column;align-items:stretch}.pick{order:2}.paid{order:3}.columns>div{order:1}.inputs{grid-template-columns:1fr}.numbers{grid-template-columns:1fr 1fr}.lotlist{grid-template-columns:1fr}.dates>div{padding:10px}.dates b{font-size:15px}.dates time{font-size:12px}.label{letter-spacing:.3px}article h3{font-size:24px}h1{font-size:37px;letter-spacing:-1.3px}.bar button{padding:7px}.bar .brand{gap:7px}.bar svg{width:30px;height:30px}.tries span{display:none}.pick{scroll-margin-top:16px}.jump{position:sticky;z-index:1;bottom:10px;margin-top:12px;text-align:center}.jump a{display:block;background:#00574f;color:#fff;border-radius:10px;font-size:14px;padding:11px;text-decoration:none;box-shadow:0 3px 12px #203c3929}.pairs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);width:100%}.pairs select{width:100%}.lead p{font-size:15px}.guidance{font-size:13.5px}.info{align-items:flex-start}.info button{text-align:left}}
+@media(min-width:591px){.jump{display:none}}
+@media(max-width:360px){.inner{padding:0 12px}.dates,.numbers{grid-template-columns:1fr}.pairs{grid-template-columns:1fr}.label span{font-size:10px}#plan,.filters,.pick,.paid,article{padding:14px}.key{display:none}.brand small{display:none}}
+@media print{body{font-size:11pt;background:white;color:black}.inner{padding:0}nav,.filters,aside,.paid,.pick,.jump,.pairs,#plan,.info button,.advisory a,details{display:none!important}.columns,#results{display:block}.columns>div{display:block}.lead{padding:14px 0}.lead h1{font-size:26pt}.lotlist{grid-template-columns:1fr 1fr}article{break-inside:avoid;display:block;margin-bottom:14px}.dates{grid-template-columns:1fr 1fr}.notes{display:block}.filters p{margin:0}.key{display:none}.lotname{padding:5px}a{color:black}.paid{display:none}.advisory svg{display:none}}
+</style></head>
+<body>
+<header><div class="inner bar">
+<div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#00574f"/><path d="M8 11h24l-6 6H8zM12 21h17l-6 6H12z" fill="#f7d475"/><circle cx="10" cy="30" r="2.5" fill="white"/></svg><div>Kanokeine Tools <small data-en="PUBLIC PROCUREMENT" data-zh="公共采购"></small></div></div>
+<nav><a href="#selection" data-en="Export" data-zh="导出"></a><a href="#plan" data-en="Capacity" data-zh="产能试算"></a><a href="#notes" data-en="Sources" data-zh="数据来源"></a><button id="lang" type="button" aria-label="切换语言 / Change language">简体中文</button></nav>
+</div></header>
+<main class="inner">
+<section class="lead">
+<div><div class="label"><b>EU</b><span data-en="TRANSLATION &amp; INTERPRETING     /     29 DEC 2026" data-zh="翻译与口译     /     2026 年 12 月 29 日"></span></div>
+<h1 data-en="Language Lot Finder" data-zh="翻译标段筛选器"></h1>
+<p data-en="Find the work your team can cover. Check each buyer’s requirements and export the lots you want to review." data-zh="按团队语种筛选标段，分别核对提问和投标时间，导出有意向的项目。"></p></div>
+<div class="key"><strong>32</strong><div><b data-en="lots in 6 notices" data-zh="个标段，来自 6 份公告"></b><span data-en="Fixed sample · Works offline" data-zh="固定样例 · 可离线使用"></span></div></div>
+</section>
+<div class="advisory"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 5v6m0 2v2"/></svg><span id="clocknote"></span>
+<a href="https://ted.europa.eu/en/search/result?query=%28classification-cpv%20%3D%2079530000%20OR%20classification-cpv%20%3D%2079540000%29%20AND%20form-type%20%3D%20competition%20SORT%20BY%20publication-date%20DESC&amp;scope=ACTIVE&amp;onlyLatestVersions=true&amp;page=1" target="_blank" rel="noreferrer noopener" data-en="Search TED ↗" data-zh="在 TED 查看最新公告 ↗"></a></div>
+<noscript>Open this file in a browser with JavaScript enabled. / 请用支持 JavaScript 的浏览器打开。</noscript>
+<section class="filters">
+<div class="inputs">
+<label class="find"><span data-en="Language, work or notice" data-zh="语种、工作内容或公告编号"></span>
+<input id="query" type="search" maxlength="120" autocomplete="off" spellcheck="false" placeholder="English to Dutch"></label>
+<label><span data-en="Service" data-zh="服务类型"></span><select id="work"><option value="" data-en="All work" data-zh="全部"></option><option value="law" data-en="Legal translation" data-zh="法律翻译"></option><option value="text" data-en="All written translation" data-zh="笔译和编辑"></option><option value="speech" data-en="Interpreting" data-zh="口译"></option></select></label>
+<label><span data-en="Buyer" data-zh="采购方"></span><select id="buyer"><option value="" data-en="All buyers" data-zh="全部采购方"></option></select></label>
+<label><span data-en="Time window" data-zh="时间范围"></span><select id="window"><option value="future" data-en="Tender date ahead" data-zh="投标期未过"></option><option value="questions" data-en="Question date ahead" data-zh="提问期未过"></option><option value="all" data-en="All snapshot dates" data-zh="全部日期"></option><option value="past" data-en="Past tender dates" data-zh="投标期已过"></option></select></label>
+</div>
+<div class="tweaks"><div class="tries"><span data-en="Try" data-zh="试试"></span><button type="button" data-try="Dutch" data-en="English to Dutch" data-zh="英语译荷兰语"></button><button type="button" data-try="French" data-en="French legal" data-zh="法语法律翻译"></button><button type="button" data-try="hse" data-en="Irish healthcare" data-zh="爱尔兰医疗"></button></div><button class="minimal" id="reset" type="button" data-en="Reset filters" data-zh="重置筛选"></button></div>
+</section>
+<div class="overview"><h2 id="count" aria-live="polite"></h2><div class="pairs">
+<label><span data-en="Sort" data-zh="排序"></span><select id="sort"><option value="due" data-en="Tender deadline" data-zh="投标截止"></option><option value="ask" data-en="Question cutoff" data-zh="提问截止"></option></select></label>
+<label><span data-en="Zone" data-zh="时区"></span><select id="zone"><option value="UTC">UTC</option><option value="Europe/Brussels" data-en="Brussels" data-zh="布鲁塞尔"></option><option value="Europe/Dublin" data-en="Dublin" data-zh="都柏林"></option><option value="Asia/Shanghai" data-en="Beijing" data-zh="北京"></option><option value="America/New_York" data-en="New York" data-zh="纽约"></option></select></label></div></div>
+<div class="columns">
+<div><div id="results"></div><p id="empty" hidden></p><div class="jump"><a id="jump" href="#selection"></a></div></div>
+<aside><section class="pick" id="selection"><span class="eye" data-en="YOUR SELECTION" data-zh="已选标段"></span><h2 id="selcount" aria-live="polite"></h2>
+<div id="selinfo"></div>
+<div class="pickrow"><button id="all" type="button" data-en="Add visible" data-zh="添加显示结果"></button><button type="button" id="clear" data-en="Clear" data-zh="清空"></button></div>
+<button type="button" id="only" aria-pressed="false"></button>
+<button type="button" class="primary" id="csv"></button>
+<button type="button" id="icsdue"></button><button type="button" id="icsask"></button>
+<p class="fine" data-en="Closing the file clears your selection. Calendar files include future dates only, one marker per notice, with no reminders. Each marker starts at the beginning of the listed minute." data-zh="关闭文件会清除选择。日历只含尚未截止的日期，每份公告一个标记，始于所列分钟的第 0 秒，不带提醒。"></p>
+<div role="status" id="exportNote"></div></section>
+<section class="paid"><span class="eye" data-en="OPTIONAL · PAID" data-zh="可选 · 付费工具"></span><h3>Tender Shortlist Desk</h3>
+<p data-en="Need to compare this list with your next export? Import the CSV into our offline HTML tool to group notices and keep review notes." data-zh="需要对照下一批公告？把 CSV 导入我们的离线英文工具，按公告分组、比较不同批次并保留审核笔记。"></p>
+<a target="_blank" rel="noopener noreferrer" href="https://kanokeine-tools-shop.fourthwall.com/products/eu-tender-tracker-cpv-code-finder-tender-shortlist-desk?utm_source=github&amp;utm_medium=offline_tool&amp;utm_campaign=language_lot_finder_v1" data-en="View paid tool ↗" data-zh="查看付费工具 ↗"></a>
+<p class="fine" data-en="We sell this English-language tool. All exports above work without it." data-zh="我们销售这款软件。上方所有导出功能均可免费使用。"></p></section>
+</aside></div>
+<section id="plan"><div class="intro"><div class="eye" data-en="WORKLOAD" data-zh="工作量估算"></div><h2 data-en="Can the team finish in time?" data-zh="团队能否按时完成？"></h2><p data-en="Try your own word count and delivery window. These example numbers are independent of the tender data. Allow time for holidays and handover." data-zh="按自己的字数和交付周期试算。示例值与公告无关，请自行扣除假期和交接时间。"></p></div>
+<div class="numbers">
+<label><span data-en="Total words" data-zh="总词数"></span><input type="number" id="volume" min="1" max="1000000000" value="24000"></label>
+<label><span data-en="Words / person / day" data-zh="每人每天词数"></span><input type="number" id="pace" min="1" max="10000000" value="2000"></label>
+<label><span data-en="Translators" data-zh="译员人数"></span><input type="number" id="team" min="1" max="1000" value="2"></label>
+<label><span data-en="Review days" data-zh="另留审校天数"></span><input type="number" id="review" min="0" max="1000" value="2"></label>
+<label><span data-en="Days available" data-zh="可用工作日"></span><input type="number" id="available" min="1" max="3650" value="10"></label></div>
+<output id="capacity" aria-live="polite"></output>
+<p class="fine" data-en="Assumes equal daily pace and an even split. Translation takes whole days, followed by review. Interpreting time is excluded." data-zh="按等速均分工作量，翻译时间向上取整至整天，之后再审校。未计口译时间。"></p></section>
+<footer id="notes"><h2 data-en="How to read the dates" data-zh="怎样核对截止时间"></h2>
+<div class="notes"><p data-en="This sample was extracted on 29 December 2026 at 04:46 UTC. We filtered 78 latest notices down to six open procedures with English among the permitted submission languages. The language of the bid can differ from the language of the work." data-zh="样例提取于 2026 年 12 月 29 日 04:46 UTC。从 78 份最新版本公告中筛出 6 份允许用英语投标的公开程序。投标文件和实际交付的语种可能不同。"></p>
+<p data-en="Cutoffs for questions (BT-13) and tenders (BT-131) are separate. Your device clock drives the date filters. The sample does not update. Check each original notice and subsequent amendments. No eligibility assessment is made here." data-zh="提问截止时间（BT-13）和投标截止时间（BT-131）分开显示。截止状态和筛选使用设备时间，数据不会自动更新。请核查采购原文和更正公告，参与资格以采购文件为准。"></p>
+<p data-en="Source © European Union, TED. Selected fields, translated descriptions and converted dates. This independent sample covers a subset of notices. Searches and selections stay in memory. Only links you open go online." data-zh="来源 © 欧盟 TED。选取部分字段，翻译和缩写描述并换算时间。独立制作的样例仅覆盖部分公告。筛选和选择保留在当前页面中，点击外部链接时才会联网。"></p></div>
+<div class="sources"><a href="https://ted.europa.eu/en/legal-notice" target="_blank" rel="noreferrer noopener" data-en="TED reuse terms ↗" data-zh="TED 复用条款 ↗"></a><a href="https://docs.ted.europa.eu/ODS/latest/reuse/field-list.html" target="_blank" rel="noreferrer noopener" data-en="TED data fields ↗" data-zh="TED 字段定义 ↗"></a><a href="https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/language-2026-12-29" target="_blank" rel="noreferrer noopener" data-en="Original sample &amp; Excel ↗" data-zh="样例来源与 Excel ↗"></a></div>
+<details><summary data-en="Code license" data-zh="代码许可"></summary><pre>MIT License
+
+Copyright (c) 2026 Kanokeine Tools
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre></details>
+</footer>
+</main><script>'use strict';
+function finder(data) {
+  const byId = new Map(data.entries.map(n => [n.id,n]));
+  const lots = data.lots.map(l => ({...l, key:l.id+'_'+l.lot, n:byId.get(l.id)}));
+  const normalize = s => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+    .replace(/\b(?:to|from|into|in)\b/g,' ').replace(/[-_/.,→:;\s]+/g,' ').trim();
+  const searchIndex = new Map(lots.map(l => [l.key,normalize([
+    l.topic,l.zh,l.alias,l.title,l.category,l.cpv,l.id,l.lot,l.n.country,l.n.short,l.n.buyer,l.n.title,l.n.zh,l.n.region,
+    l.category==='Interpretation'?'interpreting 口译':'translation 笔译 翻译',
+    l.n.countryZh,l.n.id.replace('-','')
+  ].join(' '))]));
+  function filter(state, now) {
+    const words=normalize(state.q||'').split(' ').filter(Boolean);
+    const active=l=>Date.parse(l.due)>now;
+    const ask=l=>Date.parse(l.n.ask)>now;
+    return lots.filter(l=> (!state.savedOnly || state.selected.has(l.key)) &&
+      (!state.buyer || state.buyer===l.id) &&
+      ((state.window||'all')==='all' || (state.window==='questions'?ask(l):state.window==='past'?!active(l):active(l))) &&
+      (!state.work || (state.work==='law' ? l.category==='Legal translation' :
+        state.work==='speech' ? l.category==='Interpretation' : l.category!=='Interpretation')) &&
+      words.every(w=>searchIndex.get(l.key).includes(w)));
+  }
+  function groups(rows,sort='due', now=0) {
+    const selected=new Map();
+    for(const row of rows){
+      if(!selected.has(row.id))selected.set(row.id,{n:row.n,lots:[]});
+      selected.get(row.id).lots.push(row);
+    }
+    const order=(a,b)=> (a<=now)-(b<=now) || a-b;
+    return Array.from(selected.values()).sort((a,b)=>order(Date.parse(a.n[sort]),Date.parse(b.n[sort])) || a.n.id.localeCompare(b.n.id));
+  }
+  function deadlines(rows, now, type) {
+    return groups(rows,type,now).filter(g=>Date.parse(g.n[type])>now);
+  }
+  function when(iso,zone,zh=false){
+    const parts=new Intl.DateTimeFormat('en-GB',{timeZone:zone,month:'short',day:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date(iso));
+    const m=Object.fromEntries(parts.map(x=>[x.type,x.value]));
+    const date=zh?m.year+'年'+('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').indexOf(m.month.slice(0,3))+1)+'月'+Number(m.day)+'日':m.day+' '+m.month+' '+m.year;
+    return {date,clock:m.hour+':'+m.minute+':'+m.second};
+  }
+  const csvcell=s=>{
+    const t=String(s??'');
+    if(/^[\x00-\x20]*[=+\-@]/.test(t))throw Error('Unsafe field');
+    return /[",\r\n]/.test(t)?'"'+t.replaceAll('"','""')+'"':t;
+  };
+  function csv(rows) {
+    const table=[['notice','title','buyers','countries','date','cpv','estimatedValue','currency','deadline','lot']];
+    for(const l of rows) table.push([l.id,l.n.title+' / '+l.topic,l.n.buyer,l.region,l.n.at,l.cpv,'','',l.n.dueOriginal,l.lot]);
+    return '\uFEFF'+table.map(row=>row.map(csvcell).join(',')).join('\r\n')+'\r\n';
+  }
+  function fold(line) {
+    let res='',n=0;
+    for(const ch of line){
+      const len=new TextEncoder().encode(ch).length;
+      if(n+len>75){res+='\r\n ';n=1;}
+      res+=ch;n+=len;
+    }
+    return res;
+  }
+  function calendar(rows,now,kind){
+    if(!['due','ask'].includes(kind))throw Error('Unsupported deadline');
+    const selected=deadlines(rows,now,kind);
+    if(!selected.length)return '';
+    const esc=s=>s.replaceAll('\\','\\\\').replaceAll('\n','\\n').replaceAll(',','\\,').replaceAll(';','\\;');
+    const stamp=t=>new Date(t).toISOString().replace(/\.\d{3}/,'').replace(/[-:]/g,'');
+    const entries=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Kanokeine Tools//Language Lot Finder 1.0//EN','CALSCALE:GREGORIAN'];
+    for(const {n} of selected) {
+      const t=n[kind];
+      const label=kind==='ask'?'Questions due':'Tender due';
+      const note=label+' for '+n.id+' ('+n.count+(n.count===1?' lot)':' lots)')+'.\nTED timestamp '+n[kind+'Original']+'. This marker starts at the beginning of the published minute.\nSnapshot of 29 Dec 2026. Check amendments and exact deadlines on the buyer site before relying on it.\nBuyer '+n.official+'\nTED '+n.url+'\nSource © European Union. Times converted to UTC.';
+      entries.push('BEGIN:VEVENT','UID:'+n.uid[kind],'DTSTAMP:'+stamp(data.now),'DTSTART:'+stamp(Math.floor(Date.parse(t)/60000)*60000),
+        'DURATION:PT1M','SUMMARY:'+esc(label+' | '+n.short+' | '+n.title),'DESCRIPTION:'+esc(note),'TRANSP:TRANSPARENT','URL:'+n.url,'END:VEVENT');
+    }
+    entries.push('END:VCALENDAR');
+    return entries.map(fold).join('\r\n')+'\r\n';
+  }
+  function estimate(volume,pace,team,review,available) {
+    if(![volume,pace,team,review,available].every(Number.isSafeInteger)||volume<1||pace<1||team<1||review<0||available<1||volume>1e9||pace>1e7||team>1000||review>1000||available>3650)return null;
+    const days=Math.ceil(volume/(pace*team))+review;
+    const margin=available-days,cap=Math.max(0,available-review)*team*pace;
+    const need=available<=review?null:Math.ceil(volume/(pace*(available-review)));
+    return {days,margin,cap,need};
+  }
+  return {lots,filter,groups,when,csv,calendar,deadlines,estimate};
+}
+
+const library={"now":"2026-12-29T04:46:43+00:00","source":"publication-date >= 20261101 AND (classification-cpv = 79530000 OR classification-cpv = 79540000) AND form-type = competition SORT BY publication-date DESC","stats":{"published":93,"current":78,"filtered":{"English submission not identified":28,"other main CPV":26,"other procedure":4,"earlier or absent deadline":14},"selected":6,"lots":32},"entries":[{"id":"824037-2026","who":"European Central Bank","short":"ECB","title":"Legal translation and revision","buyer":"European Central Bank","region":"DEU","country":"Germany","kind":"Amendment","at":"2026-11-26","count":7,"ask":"2026-12-30T22:59:00Z","due":"2027-01-13T11:00:00Z","askOriginal":"2026-12-30 22:59:00 UTC","dueOriginal":"2027-01-13 11:00:00 UTC","offset":"UTC","askOpen":true,"submission":"English","url":"https://ted.europa.eu/en/notice/-/detail/824037-2026","official":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","sourceLabel":"ECB amendment, section 5.1.12","note":"Change notice. Check both translation directions and any on-site work.","proc":"2b3f006f-ed6b-4a96-9c35-fde903e89cd4","zh":"法律翻译与审校","noteZh":"更正公告。请核对双向翻译和现场服务条件。","countryZh":"德国","uid":{"ask":"6c26b63d-d946-5918-bfd2-e5f50dadd515","due":"6d8fc5f3-efb7-5cd9-a012-a0d189a2db1c"}},{"id":"858536-2026","who":"Health Service Executive","short":"HSE","title":"Primary care language services","buyer":"Health Service Executive","region":"IRL","country":"Ireland","kind":"Notice","at":"2026-12-10","count":2,"ask":"2026-12-23T12:30:00Z","due":"2027-01-20T12:30:00Z","askOriginal":"2026-12-23 12:30:00 UTC","dueOriginal":"2027-01-20 12:30:00 UTC","offset":"UTC","askOpen":false,"submission":"English","url":"https://ted.europa.eu/en/notice/-/detail/858536-2026","official":"https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9665954","sourceLabel":"eTenders 9665954","note":"South-East area only. Check the two service descriptions separately.","proc":"71412ea1-4814-4f0e-9b8c-a4d2b61fdf7d","zh":"基层医疗语言服务","noteZh":"仅覆盖爱尔兰东南地区。请分别核对笔译与口译要求。","countryZh":"爱尔兰","uid":{"ask":"29dc451d-5880-5b65-bad5-6be3b863d5e5","due":"6ec975f8-f739-5c57-a868-ffa91b5661aa"}},{"id":"895806-2026","who":"EU Translation Centre","short":"CdT","title":"Legal translation from English","buyer":"Translation Centre for the Bodies of the European Union","region":"LUX","country":"Luxembourg","kind":"Notice","at":"2026-12-23","count":20,"ask":"2027-01-21T22:59:59Z","due":"2027-01-29T17:00:59Z","askOriginal":"2027-01-21 23:59:59 UTC+01:00","dueOriginal":"2027-01-29 18:00:59 UTC+01:00","offset":"UTC+01:00","askOpen":true,"submission":"English + 23 others","url":"https://ted.europa.eu/en/notice/-/detail/895806-2026","official":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","sourceLabel":"CdT LEG26-SCEN","note":"Check the target language and the separate registration form. The buyer lists 4 Jan for portal access.","proc":"8a6de480-57f6-40bb-abb7-f713a0ae5273","zh":"英语法律文本翻译","noteZh":"请确认目标语言及独立登记表。买方列出的平台开放日期为 1 月 4 日。","countryZh":"卢森堡","uid":{"ask":"b25b8900-3f89-580b-add8-b0088c1404ec","due":"73c6d8c6-2282-58bc-add8-104ff8c8f2e1"}},{"id":"831347-2026","who":"Irish Electoral Commission","short":"Electoral Commission","title":"Irish translation and editing","buyer":"An Coimisiún Toghcháin The Electoral Commission","region":"IRL","country":"Ireland","kind":"Notice","at":"2026-11-30","count":1,"ask":"2027-01-18T12:00:00Z","due":"2027-02-01T12:00:00Z","askOriginal":"2027-01-18 12:00:00 UTC","dueOriginal":"2027-02-01 12:00:00 UTC","offset":"UTC","askOpen":true,"submission":"English","url":"https://ted.europa.eu/en/notice/-/detail/831347-2026","official":"https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9589385","sourceLabel":"eTenders 9589385","note":"Read the framework terms and check the editorial experience required.","proc":"e073b8c0-2796-4d6f-ac94-f1f19b6af4e0","zh":"爱尔兰语翻译与编辑","noteZh":"请核对框架协议和编辑经验要求。","countryZh":"爱尔兰","uid":{"ask":"85d7db35-9495-5763-85b5-c13699a57a50","due":"94c2dcd8-f13a-5d34-a249-ccb87439dbf1"}},{"id":"868131-2026","who":"Eurojust","short":"Eurojust","title":"Interpretation for Eurojust","buyer":"European Union Agency for Criminal Justice Cooperation (Eurojust)","region":"NLD","country":"Netherlands","kind":"Notice","at":"2026-12-14","count":1,"ask":"2027-02-11T22:59:59Z","due":"2027-02-19T13:00:59Z","askOriginal":"2027-02-11 23:59:59 UTC+01:00","dueOriginal":"2027-02-19 14:00:59 UTC+01:00","offset":"UTC+01:00","askOpen":true,"submission":"English + 23 others","url":"https://ted.europa.eu/en/notice/-/detail/868131-2026","official":"https://www.eurojust.europa.eu/procurement/provision-interpretation-services-2026","sourceLabel":"Eurojust procurement","note":"Check simultaneous, consecutive and whispered interpreting requirements.","proc":"9ae43e22-ba6b-4f26-a6f0-922ed382a820","zh":"欧洲司法合作机构口译","noteZh":"请核对同声传译、交替传译和耳语传译要求。","countryZh":"荷兰","uid":{"ask":"0c8efb0c-073f-58b3-9208-1d68aa00a9ba","due":"11c8cd3c-4086-5c6a-9ccb-2812636d243e"}},{"id":"880896-2026","who":"European Public Prosecutor’s Office","short":"EPPO","title":"Interpretation for the EPPO","buyer":"European Public Prosecutor’s Office","region":"LUX","country":"Luxembourg","kind":"Notice","at":"2026-12-18","count":1,"ask":"2027-02-17T22:59:59Z","due":"2027-02-25T16:00:59Z","askOriginal":"2027-02-17 23:59:59 UTC+01:00","dueOriginal":"2027-02-25 17:00:59 UTC+01:00","offset":"UTC+01:00","askOpen":true,"submission":"English + 23 others","url":"https://ted.europa.eu/en/notice/-/detail/880896-2026","official":"https://www.eppo.europa.eu/about/procurement/provision-interpretation-services_en","sourceLabel":"EPPO procurement","note":"Confirm languages, delivery locations and availability with the buyer documents.","proc":"e29b7a65-d52e-4c95-80e3-bbe37141e5b9","zh":"欧洲检察官办公室口译","noteZh":"请在买方文件中核实语种、服务地点和可用时段。","countryZh":"卢森堡","uid":{"ask":"65fd2904-54e9-5f47-bff0-c4e4d3b2ec89","due":"58aaf4a7-a497-5117-b913-2a3fbee4cb7b"}}],"lots":[{"id":"824037-2026","lot":"LOT-0001","topic":"Bulgarian legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in Bulgarian","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"български BG","zh":"保加利亚语法律翻译"},{"id":"824037-2026","lot":"LOT-0002","topic":"French legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in French.","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"français FR 法文","zh":"法语法律翻译"},{"id":"824037-2026","lot":"LOT-0003","topic":"Croatian legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in Croatian.","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"hrvatski HR","zh":"克罗地亚语法律翻译"},{"id":"824037-2026","lot":"LOT-0004","topic":"Hungarian legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in Hungarian.","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"magyar HU","zh":"匈牙利语法律翻译"},{"id":"824037-2026","lot":"LOT-0005","topic":"Polish legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in Polish.","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"polski PL","zh":"波兰语法律翻译"},{"id":"824037-2026","lot":"LOT-0006","topic":"Romanian legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in Romanian.","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"română RO","zh":"罗马尼亚语法律翻译"},{"id":"824037-2026","lot":"LOT-0007","topic":"Slovenian legal work","cpv":"79530000","category":"Legal translation","title":"Provision of Legal translation and other related activities in Slovenian.","short":"ECB","due":"2027-01-13T11:00:00Z","region":"DEU","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/824037-2026","source":"https://www.ecb.europa.eu/ecb/jobsproc/proc/pdf/ecb.procurContractChangeNotice-2026-ojs230-824037.en.pdf","alias":"slovenščina SL","zh":"斯洛文尼亚语法律翻译"},{"id":"858536-2026","lot":"LOT-0001","topic":"Multiple languages","cpv":"79530000","category":"Translation","title":"Multi Language Translation Services","short":"HSE","due":"2027-01-20T12:30:00Z","region":"IRL","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/858536-2026","source":"https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9665954","zh":"多语种笔译","alias":"healthcare medical care 医疗 医护"},{"id":"858536-2026","lot":"LOT-0002","topic":"Interpretation","cpv":"79530000","category":"Interpretation","title":"Interpretation Services","short":"HSE","due":"2027-01-20T12:30:00Z","region":"IRL","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/858536-2026","source":"https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9665954","zh":"医护口译","alias":"healthcare medical care 医疗 医护"},{"id":"895806-2026","lot":"LOT-0001","topic":"English to Bulgarian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Bulgarian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"български BG English 英文 英语 法律翻译","zh":"英语 → 保加利亚语"},{"id":"895806-2026","lot":"LOT-0002","topic":"English to Czech","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Czech","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"čeština CS English 英文 英语 法律翻译","zh":"英语 → 捷克语"},{"id":"895806-2026","lot":"LOT-0003","topic":"English to Danish","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Danish","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"dansk DA English 英文 英语 法律翻译","zh":"英语 → 丹麦语"},{"id":"895806-2026","lot":"LOT-0004","topic":"English to Greek","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Greek","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"ελληνικά EL English 英文 英语 法律翻译","zh":"英语 → 希腊语"},{"id":"895806-2026","lot":"LOT-0005","topic":"English to Estonian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Estonian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"eesti ET English 英文 英语 法律翻译","zh":"英语 → 爱沙尼亚语"},{"id":"895806-2026","lot":"LOT-0006","topic":"English to Finnish","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Finnish","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"suomi FI English 英文 英语 法律翻译","zh":"英语 → 芬兰语"},{"id":"895806-2026","lot":"LOT-0007","topic":"English to Irish","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Irish","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"Gaeilge GA English 英文 英语 法律翻译","zh":"英语 → 爱尔兰语"},{"id":"895806-2026","lot":"LOT-0008","topic":"English to Croatian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Croatian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"hrvatski HR English 英文 英语 法律翻译","zh":"英语 → 克罗地亚语"},{"id":"895806-2026","lot":"LOT-0009","topic":"English to Hungarian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Hungarian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"magyar HU English 英文 英语 法律翻译","zh":"英语 → 匈牙利语"},{"id":"895806-2026","lot":"LOT-0010","topic":"English to Italian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Italian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"italiano IT English 英文 英语 法律翻译","zh":"英语 → 意大利语"},{"id":"895806-2026","lot":"LOT-0011","topic":"English to Lithuanian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Lithuanian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"lietuvių LT English 英文 英语 法律翻译","zh":"英语 → 立陶宛语"},{"id":"895806-2026","lot":"LOT-0012","topic":"English to Latvian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Latvian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"latviešu LV English 英文 英语 法律翻译","zh":"英语 → 拉脱维亚语"},{"id":"895806-2026","lot":"LOT-0013","topic":"English to Maltese","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Maltese","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"Malti MT English 英文 英语 法律翻译","zh":"英语 → 马耳他语"},{"id":"895806-2026","lot":"LOT-0014","topic":"English to Dutch","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Dutch","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"Nederlands NL English 英文 英语 法律翻译","zh":"英语 → 荷兰语"},{"id":"895806-2026","lot":"LOT-0015","topic":"English to Polish","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Polish","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"polski PL English 英文 英语 法律翻译","zh":"英语 → 波兰语"},{"id":"895806-2026","lot":"LOT-0016","topic":"English to Portuguese","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Portuguese","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"português PT 葡语 English 英文 英语 法律翻译","zh":"英语 → 葡萄牙语"},{"id":"895806-2026","lot":"LOT-0017","topic":"English to Romanian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Romanian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"română RO English 英文 英语 法律翻译","zh":"英语 → 罗马尼亚语"},{"id":"895806-2026","lot":"LOT-0018","topic":"English to Slovak","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Slovak","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"slovenčina SK English 英文 英语 法律翻译","zh":"英语 → 斯洛伐克语"},{"id":"895806-2026","lot":"LOT-0019","topic":"English to Slovenian","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Slovenian","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"slovenščina SL English 英文 英语 法律翻译","zh":"英语 → 斯洛文尼亚语"},{"id":"895806-2026","lot":"LOT-0020","topic":"English to Swedish","cpv":"79530000","category":"Legal translation","title":"Provision of translation and post-editing services regarding texts in the legal field from English into Swedish","short":"CdT","due":"2027-01-29T17:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/895806-2026","source":"https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen","alias":"svenska SV English 英文 英语 法律翻译","zh":"英语 → 瑞典语"},{"id":"831347-2026","lot":"LOT-0001","topic":"Irish language","cpv":"79530000","category":"Translation and editing","title":"Request for Tenders for the provision of Irish Translation and Editor Services","short":"Electoral Commission","due":"2027-02-01T12:00:00Z","region":"IRL","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/831347-2026","source":"https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9589385","zh":"爱尔兰语翻译与编辑","alias":"Gaeilge"},{"id":"868131-2026","lot":"LOT-0001","topic":"Check specifications","cpv":"79540000","category":"Interpretation","title":"Provision of Interpretation services to Eurojust","short":"Eurojust","due":"2027-02-19T13:00:59Z","region":"NLD","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/868131-2026","source":"https://www.eurojust.europa.eu/procurement/provision-interpretation-services-2026","zh":"口译 · 详见采购文件","alias":"interpreting"},{"id":"880896-2026","lot":"LOT-0001","topic":"Check specifications","cpv":"79540000","category":"Interpretation","title":"Provision of Interpretation services","short":"EPPO","due":"2027-02-25T16:00:59Z","region":"LUX","noticeUrl":"https://ted.europa.eu/en/notice/-/detail/880896-2026","source":"https://www.eppo.europa.eu/about/procurement/provision-interpretation-services_en","zh":"口译 · 详见采购文件","alias":"interpreting"}]};
+const app=finder(library);
+const $=id=>document.getElementById(id);
+const selected=new Set();
+const label=(en,cn)=>zh?cn:en;
+let zh=/^zh\b/i.test(navigator.language||'en');
+let only=false,visible=[];
+const list=ids=>ids.map($);
+const num=v=>v.toLocaleString(zh?'zh-CN':'en-GB');
+const make=(tag,value,cls)=>{
+  const el=document.createElement(tag);
+  if(value!==undefined)el.textContent=value;
+  if(cls)el.className=cls;
+  return el;
+};
+const link=(caption,target)=>{
+  const a=make('a',caption);
+  a.href=target;a.rel='noreferrer noopener';a.target='_blank';
+  return a;
+};
+const option=(parent,value,text)=>{
+  const el=make('option',text);el.value=value;parent.append(el);
+};
+function localize(){
+  document.documentElement.lang=zh?'zh-CN':'en';
+  for(const el of document.querySelectorAll('[data-en][data-zh]'))el.textContent=zh?el.dataset.zh:el.dataset.en;
+  $('lang').textContent=label('简体中文','English');
+  $('lang').setAttribute('lang',zh?'en':'zh-CN');
+  $('query').placeholder=label('Dutch, ECB, LOT-0014…','荷兰语、ECB、LOT-0014…');
+  $('exportNote').textContent='';
+}
+function totals(n,g){
+  return label(n+(n===1?' lot':' lots')+' · '+g+(g===1?' notice':' notices'),n+' 个标段 · '+g+' 份公告');
+}
+function badge(n,key,now) {
+  const date=n[key],delta=Date.parse(date)-now, expired=delta<=0, near=delta>0&&delta<=72*3600000;
+  const box=make('div',undefined,expired?'over':near?'near':'normal');
+  const what=key==='due'?label('Tenders','投标截止'):label('Questions','提问截止');
+  const extra=expired?label(' · Past',' · 已过期'):near?label(' · Within 72 h',' · 72 小时内'):'';
+  const time=app.when(date,$('zone').value,zh);
+  const note=make('time',time.clock+' '+$('zone').value);
+  note.dateTime=date;note.title=n[key+'Original'];
+  box.append(make('small',what+extra),make('b',time.date),note);
+  return box;
+}
+function buildCard({n,lots},now) {
+  const node=make('article');
+  const top=make('div',undefined,'ancestry');
+  const id=n.id+(n.kind==='Amendment'?label(' · Amended',' · 更正'):'');
+  top.append(make('span',n.short+' / '+(zh?n.countryZh:n.country)),link('TED '+id+' ↗',n.url));
+  const times=make('div',undefined,'dates');times.append(badge(n,'ask',now),badge(n,'due',now));
+  const note=label('Bids accepted in '+(n.submission==='English'?'English. ':'English and 23 others. '),n.submission==='English'?'投标语言为英语。':'可用英语等 24 种语言投标。')+(zh?n.noteZh:n.note);
+  const part=make('div',undefined,'lotlist');
+  const toggles=[];
+  const toggle=make('button');
+  toggle.type='button';toggle.dataset.group=n.id;
+  for(const lot of lots){
+    const wrap=make('label',undefined,'lotname');
+    const checkbox=make('input');checkbox.type='checkbox';checkbox.value=lot.key;checkbox.checked=selected.has(lot.key);checkbox.name='lot';
+    checkbox.setAttribute('aria-label',n.short+' '+lot.lot+' '+(zh?lot.zh:lot.topic));
+    const info=make('span',zh?lot.zh:lot.topic);
+    info.append(make('small',lot.lot+' · CPV '+lot.cpv));
+    wrap.append(checkbox,info);wrap.title=lot.title;
+    checkbox.addEventListener('change',()=>{
+      if(checkbox.checked)selected.add(lot.key);else selected.delete(lot.key);
+      changed();
+      if(only)render();else {updateButton();selection(Date.now());}
+    });
+    toggles.push(checkbox);
+    part.append(wrap);
+  }
+  function updateButton(){
+    const included=lots.every(x=>selected.has(x.key));
+    toggle.textContent=(included?label('Remove shown','移除本组'):label('Add shown','选中本组'))+' ('+lots.length+')';
+  }
+  toggle.addEventListener('click',()=>{
+    const enabled=!lots.every(x=>selected.has(x.key));
+    for(const el of toggles){
+      if(enabled)selected.add(el.value);else selected.delete(el.value);
+      el.checked=enabled;
+    }
+    changed();if(only)render();else {updateButton();selection(Date.now());}
+  });
+  updateButton();
+  const bottom=make('div',undefined,'info');
+  bottom.append(link(label('Buyer documents ↗','采购方文件 ↗'),n.official),toggle);
+  node.append(top,make('h3',zh?n.zh:n.title),make('p',n.buyer,'by'),times,make('p',note,'guidance'),part,bottom);
+  return node;
+}
+function chosen(){return app.lots.filter(l=>selected.has(l.key));}
+function changed(){
+  $('exportNote').textContent='';
+  if(!selected.size)only=false;
+}
+function selection(now) {
+  const rows=chosen();
+  const groups=app.groups(rows,'due',now);
+  const ask=app.deadlines(rows,now,'ask').length;
+  const due=app.deadlines(rows,now,'due').length;
+  const count=totals(rows.length,groups.length);
+  const hidden=rows.length-visible.filter(l=>selected.has(l.key)).length;
+  $('selcount').textContent=count;
+  $('selinfo').textContent= !rows.length?label('Select a lot to build a review file.','勾选标段，制作审核清单。'):
+    label(hidden+' hidden by the filters. CSV includes all selected lots.','其中 '+hidden+' 项被筛选隐藏。CSV 包含所有已选标段。');
+  $('all').disabled=visible.every(l=>selected.has(l.key));
+  $('clear').disabled=$('csv').disabled=rows.length===0;
+  $('only').disabled=rows.length===0&&!only;
+  $('only').textContent=only?label('Show all matches','显示全部匹配结果'):label('Show selected only','只看已选标段');
+  $('only').setAttribute('aria-pressed',String(only));
+  $('csv').textContent=label('Export CSV','导出 CSV')+' · '+rows.length;
+  $('icsdue').textContent=label('Tender calendar','投标日历')+' · '+due;
+  $('icsask').textContent=label('Question calendar','提问日历')+' · '+ask;
+  $('icsask').disabled=!ask;$('icsdue').disabled=!due;
+  $('jump').textContent=label('Selection & exports ↓  ·  ','查看和导出 ↓  ·  ')+count;
+  $('jump').parentElement.hidden=!rows.length;
+}
+function filtered() {
+  return {q:$('query').value,work:$('work').value,buyer:$('buyer').value,window:$('window').value,savedOnly:only,selected};
+}
+function render(){
+  const now=Date.now(), state=filtered();
+  const future=library.entries.some(n=>Date.parse(n.due)>now);
+  $('clocknote').textContent=future?
+    label('Dates are from 29 Dec 2026. Check amendments with the buyer before relying on a deadline.','日期来自 2026 年 12 月 29 日快照。请向采购方核对后续更正。'):
+    label('All tender dates in this snapshot have passed. These lots are now worked examples.','这批公告的投标期均已过，仅用于演示。');
+  visible=app.filter(state,now);
+  const cards=app.groups(visible,$('sort').value,now);
+  $('count').textContent=(only?label('Selected · ','已选 · '):'')+totals(visible.length,cards.length);
+  $('results').replaceChildren(...cards.map(g=>buildCard(g,now)));
+  $('empty').hidden=Boolean(cards.length);
+  $('empty').textContent=only?label('No selected lots match. Reset the filters to see all results.','当前筛选没有匹配的已选标段，请重置筛选。'):label('No matches. Try another language or choose “All snapshot dates”.','没有匹配项。换个语种，或将时间范围改成“全部日期”。');
+  selection(now);
+}
+function reset(text=''){
+  $('query').value=text;$('work').value='';$('buyer').value='';$('sort').value='due';
+  $('window').value='all';only=false;render();
+}
+function save(kind){
+  const now=Date.now(),rows=chosen();
+  if(!rows.length)return;
+  const csv=kind==='csv';
+  const blobText=csv?app.csv(rows):app.calendar(rows,now,kind);
+  if(!blobText){render();return;}
+  const type=csv?'text/csv;charset=utf-8':'text/calendar;charset=utf-8';
+  const f=csv?'Selected-language-lots.csv':kind==='ask'?'Selected-questions.ics':'Selected-tenders.ics';
+  const tmp=URL.createObjectURL(new Blob([blobText],{type}));
+  const a=make('a');a.download=f;a.href=tmp;
+  document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(tmp),45000);
+  $('exportNote').textContent=label('Requested file · ','已请求保存文件 · ')+f;
+}
+const units=['volume','pace','team','review','available'];
+function estimate(){
+  const values=list(units).map(el=>el.value.trim()===''?NaN:Number(el.value));
+  const r=app.estimate(...values);
+  const target=$('capacity');
+  target.classList.toggle('low',!r || r.margin<0);
+  if(!r){target.textContent=label('Check all five fields. Enter whole numbers within the limits. Only review days can be zero.','请在五项中输入范围内的整数，只有审校天数可为零。');return;}
+  const delta=r.margin===0?label('exact fit','刚好完成'): r.margin>0?label(num(r.margin)+' spare','余 '+num(r.margin)+' 天'):label(num(-r.margin)+' short','差 '+num(-r.margin)+' 天');
+  const eng='Required days '+num(r.days)+' ('+delta+'). Capacity '+num(r.cap)+' words. '+(r.need===null?'No time left after review.':r.need>1000?'Over 1,000 translators required.':'Minimum team size '+num(r.need)+'.');
+  const cn='需 '+num(r.days)+' 天（'+delta+'），最多可译 '+num(r.cap)+' 词。'+(r.need===null?'审校已占用全部时间。':r.need>1000?'所需人数超过 1,000 人。':'至少需要 '+num(r.need)+' 名译员。');
+  target.textContent=label(eng,cn);
+}
+for(const n of library.entries)option($('buyer'),n.id,n.short);
+const userZone=Intl.DateTimeFormat().resolvedOptions().timeZone;
+if(userZone&&!Array.from($('zone').options).some(x=>x.value===userZone))option($('zone'),userZone,userZone);
+$('window').value=library.entries.some(n=>Date.parse(n.due)>Date.now())?'future':'all';
+$('lang').addEventListener('click',()=>{zh=!zh;localize();render();estimate();});
+$('query').addEventListener('input',render);
+for(const el of list(['buyer','work','window','sort','zone']))el.addEventListener('change',render);
+for(const el of list(units))el.addEventListener('input',estimate);
+for(const b of document.querySelectorAll('[data-try]'))b.addEventListener('click',()=>reset(b.dataset.try));
+$('reset').addEventListener('click',()=>reset());
+$('all').addEventListener('click',()=>{visible.forEach(l=>selected.add(l.key));changed();render();});
+$('only').addEventListener('click',()=>{
+  only=!only;
+  if(only){$('query').value='';$('work').value='';$('buyer').value='';$('window').value='all';}
+  render();
+});
+$('clear').addEventListener('click',()=>{selected.clear();changed();render();});
+$('csv').addEventListener('click',()=>save('csv'));
+$('icsdue').addEventListener('click',()=>save('due'));
+$('icsask').addEventListener('click',()=>save('ask'));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
+localize();render();estimate();
+</script></body></html>
