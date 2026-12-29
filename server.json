@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kanokeine/cpv-tender-mcp",
+  "title": "CPV Tender Kit",
+  "description": "Look up EU procurement codes in eight languages and prepare TED competition searches offline.",
+  "repository": {
+    "url": "https://github.com/KanoKeine/cpv-tender-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/KanoKeine/cpv-tender-mcp",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/KanoKeine/cpv-tender-mcp/releases/download/v1.0.0/cpv-tender-kit.mcpb",
+      "fileSha256": "eff9e874e885aa4cfea9d3037305b210fa0adaf3d9c753888fd26153deeb1ab7",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

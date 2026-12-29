@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="CPV Tender Kit">
+  <rect width="320" height="320" rx="70" fill="#103c3a"/>
+  <path d="M61 85q0-13 13-13h102l27 27h49q12 0 12 12v122q0 14-14 14H74q-13 0-13-13Z" fill="#63c4ac"/>
+  <rect x="85" y="106" width="154" height="120" rx="10" fill="#fff7dc"/>
+  <path d="M108 135h68m-68 23h44" stroke="#194543" stroke-width="11" stroke-linecap="round"/>
+  <path d="M93 180h131v46H93z" fill="#fff7dc"/>
+  <rect x="46" y="183" width="226" height="71" rx="17" fill="#efac54"/>
+  <path d="m167 206 15 15 30-32" stroke="#103c3a" transform="translate(18 10)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M79 218h57" stroke="#103c3a" stroke-width="12" stroke-linecap="round"/>
+</svg>

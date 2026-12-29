@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="332" viewBox="0 0 1140 332" role="img" aria-label="School catering. Check digit nine. Use the eight-digit code in TED.">
+<rect width="1140" height="332" rx="20" fill="#103c3a"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="41" y="48" font-size="18" letter-spacing="2.5" font-weight="bold" fill="#91d9c6">CPV 2008  /  SCHOOL CATERING</text>
+<path d="M42 74H1098" stroke="#50736f"/>
+<g font-size="54" font-family="Menlo,monospace" font-weight="bold" letter-spacing="2">
+<text x="40" y="154" fill="#fffae9">55524000<tspan fill="#f6ba61">-9</tspan></text>
+</g>
+<path d="M44 168v9h266v-9" stroke="#91d9c6" stroke-width="2" fill="none"/>
+<path d="M336 168v9h42v-9" stroke="#f6ba61" stroke-width="2" fill="none"/>
+<text x="44" y="205" font-size="18" fill="#91d9c6">Search with these eight digits</text>
+<text x="316" y="205" font-size="18" fill="#f6ba61">Check digit</text>
+<text x="41" y="267" fill="#fff7dc" font-size="22" font-weight="bold">School catering services</text>
+<text x="41" y="297" fill="#d0ebe5" font-size="18">DE  ·  Verpflegungsdienste für Schulen</text>
+<path d="M492 103V299" stroke="#50736f"/>
+<text x="531" y="120" font-size="17" letter-spacing="2" font-weight="bold" fill="#91d9c6">A BROADER SEARCH</text>
+<text x="531" y="159" font-size="24" fill="#fff7dc">Look up 55520000 for catering services.</text>
+<text x="531" y="191" font-size="18" fill="#d0ebe5">Check which code each notice actually lists.</text>
+<g fill="#fff7dc" font-family="Menlo,monospace" font-size="23">
+<text x="531" y="244">55520000</text><text x="531" y="291">55524000</text>
+</g>
+<g fill="none" stroke="#9fbdb6"><path d="M680 237h66l-7-6m7 6-7 6M680 284h66l-7-6m7 6-7 6"/></g>
+<circle cx="776" cy="237" r="6" fill="#91d9c6"/><circle cx="776" cy="284" r="6" fill="#f6ba61"/>
+<g fill="#fff7dc" font-size="21"><text x="798" y="244">Listed directly</text><text x="798" y="291">Related by prefix</text></g>
+</g></svg>
