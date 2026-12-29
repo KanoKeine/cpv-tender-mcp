@@ -1,0 +1,906 @@
+{
+  "credit": "Contains public sector information licensed under the Open Government Licence v3.0. Cabinet Office, Find a Tender, retrieved 29 December 2026. Selected fields only.",
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "releases": [
+    {
+      "ocid": "ocds-h6vhtk-07c9bd",
+      "id": "114453-2026",
+      "date": "2026-12-03T09:57:51Z",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms",
+        "id": "003622",
+        "tenderPeriod": {
+          "endDate": "2027-01-13T23:59:59Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "48000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "72000000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Durham County Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c9bd",
+      "id": "121663-2026",
+      "date": "2026-12-22T17:08:12Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms",
+        "id": "003622",
+        "tenderPeriod": {
+          "endDate": "2027-01-27T10:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "48000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "72000000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Durham County Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07896c",
+      "id": "109124-2026",
+      "date": "2026-11-18T09:31:51Z",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "Southwark Works - employment support services",
+        "id": "DN832889",
+        "tenderPeriod": {
+          "endDate": "2027-01-11T12:00:00+00:00"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "98000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "85000000"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "98000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "85000000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "London Borough of Southwark"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07896c",
+      "id": "121595-2026",
+      "date": "2026-12-22T15:56:41Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Southwark Works - employment support services",
+        "id": "DN832889",
+        "tenderPeriod": {
+          "endDate": "2027-01-25T12:00:00+00:00"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "98000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "85000000"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "98000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "85000000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "London Borough of Southwark"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-05ae7d",
+      "id": "086439-2026",
+      "date": "2026-09-11T13:58:52+01:00",
+      "tag": [
+        "planningUpdate"
+      ],
+      "tender": {
+        "title": "Technology Enabled Community Care (TECC)",
+        "id": "Project_1603",
+        "status": "planning",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33197000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "SUPPLY CHAIN COORDINATION LIMITED"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-05ae7d",
+      "id": "111769-2026",
+      "date": "2026-11-25T15:27:51Z",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "Technology Enabled Community Care (TECC)",
+        "id": "Project_1603",
+        "tenderPeriod": {
+          "endDate": "2027-01-07T15:00:00+00:00"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33197000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "48180000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125300"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125300"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32323500"
+              },
+              {
+                "scheme": "CPV",
+                "id": "48180000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33197000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              }
+            ]
+          },
+          {
+            "id": "4",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "48180000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "SUPPLY CHAIN COORDINATION LIMITED"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-05ae7d",
+      "id": "121588-2026",
+      "date": "2026-12-22T15:52:28Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Technology Enabled Community Care (TECC)",
+        "id": "Project_1603",
+        "tenderPeriod": {
+          "endDate": "2027-01-14T15:00:00+00:00"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33197000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "48180000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125300"
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125300"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32323500"
+              },
+              {
+                "scheme": "CPV",
+                "id": "48180000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33197000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "33196200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              }
+            ]
+          },
+          {
+            "id": "4",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "35121700"
+              },
+              {
+                "scheme": "CPV",
+                "id": "32571000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "35125000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "48180000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "50312600"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "SUPPLY CHAIN COORDINATION LIMITED"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07d6fa",
+      "id": "120481-2026",
+      "date": "2026-12-18T15:16:18Z",
+      "tag": [
+        "award",
+        "contract"
+      ],
+      "tender": {
+        "title": "Provision of Travel and Venue Solutions",
+        "id": "AFRS12-2026-23",
+        "status": "complete"
+      },
+      "buyer": {
+        "name": "Avon Fire Authority"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07d6fa",
+      "id": "121618-2026",
+      "date": "2026-12-22T16:20:05Z",
+      "tag": [
+        "tenderCancellation"
+      ],
+      "tender": {
+        "title": "Provision of Travel and Venue Solutions",
+        "id": "AFRS12-2026-23"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07db34",
+      "id": "122414-2026",
+      "date": "2026-12-24T16:11:50Z",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "Morden Parade Restoration",
+        "id": "ocds-h6vhtk-07db34",
+        "tenderPeriod": {
+          "endDate": "2027-01-14"
+        },
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "71000000"
+        },
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "71000000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71200000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71220000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71221000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71222000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71222100"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71222200"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71223000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "London Borough of Merton"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07d2f8",
+      "id": "118698-2026",
+      "date": "2026-12-15T14:30:46Z",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "Portable & Fixed Appliance Testing (PAT)",
+        "id": "CBMDC100116929",
+        "tenderPeriod": {
+          "endDate": "2027-01-27T16:00:00+00:00"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "LOT-0001",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "71632000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71630000"
+              }
+            ]
+          },
+          {
+            "id": "LOT-0002",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "71632000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71630000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "City of Bradford Metropolitan District Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07d2f8",
+      "id": "121608-2026",
+      "date": "2026-12-22T16:06:43Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Portable & Fixed Appliance Testing (PAT)",
+        "id": "CBMDC100116929",
+        "tenderPeriod": {
+          "endDate": "2027-01-27T16:00:00+00:00"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "LOT-0001",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "71632000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71630000"
+              }
+            ]
+          },
+          {
+            "id": "LOT-0002",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "71632000"
+              },
+              {
+                "scheme": "CPV",
+                "id": "71630000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "City of Bradford Metropolitan District Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c1c8",
+      "id": "110807-2026",
+      "date": "2026-11-23T17:21:13Z",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "Public Conveniences Cleaning and Securing Services Contract",
+        "id": "ITT-001_11/2026",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T12:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "90911000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Swanage Town Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c1c8",
+      "id": "112827-2026",
+      "date": "2026-11-28T18:15:01Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Public Conveniences Cleaning and Securing Services Contract",
+        "id": "ITT-001_11/2026",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T12:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "90911000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Swanage Town Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c1c8",
+      "id": "115303-2026",
+      "date": "2026-12-04T15:47:42Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Public Conveniences Cleaning and Securing Services Contract",
+        "id": "ITT-001_11/2026",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T12:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "90911000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Swanage Town Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c1c8",
+      "id": "117318-2026",
+      "date": "2026-12-10T16:49:38Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Public Conveniences Cleaning and Securing Services Contract",
+        "id": "ITT-001_11/2026",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T12:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "90911000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Swanage Town Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c1c8",
+      "id": "120620-2026",
+      "date": "2026-12-18T18:09:32Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Public Conveniences Cleaning and Securing Services Contract",
+        "id": "ITT-001_11/2026",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T12:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "90911000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Swanage Town Council"
+      }
+    },
+    {
+      "ocid": "ocds-h6vhtk-07c1c8",
+      "id": "122365-2026",
+      "date": "2026-12-24T12:44:44Z",
+      "tag": [
+        "tenderUpdate"
+      ],
+      "tender": {
+        "title": "Public Conveniences Cleaning and Securing Services Contract",
+        "id": "ITT-001_11/2026",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T12:00:00Z"
+        },
+        "status": "active",
+        "items": [
+          {
+            "id": "1",
+            "additionalClassifications": [
+              {
+                "scheme": "CPV",
+                "id": "90911000"
+              }
+            ]
+          }
+        ]
+      },
+      "buyer": {
+        "name": "Swanage Town Council"
+      }
+    }
+  ]
+}

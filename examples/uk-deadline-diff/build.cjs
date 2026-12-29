@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const read=p=>fs.readFileSync(path.resolve(__dirname,p),'utf8').replace(/\r\n/g,'\n');
+const sha=s=>crypto.createHash('sha256').update(s).digest('base64');
+const data=JSON.stringify(JSON.parse(read('examples/december-2026.json'))).replaceAll('<','\\u003c');
+const js=[read('src/core.cjs'),read('src/messages.js'),'const example='+data+';',read('src/ui.js')].join('\n');
+const style=read('src/style.css');
+if(/<\/script/i.test(js)||/<\/style/i.test(style))throw Error('Unexpected HTML boundary');
+const output=read('src/frame.html').replace('@@JS_HASH@@',sha(js)).replace('@@STYLE_HASH@@',sha(style)).replace('@@STYLE@@',()=>style).replace('@@JS@@',()=>js);
+if(/@@\w+@@/.test(output))throw Error('Template not complete');
+fs.writeFileSync(path.resolve(__dirname,'UK-Deadline-Diff-1.0.html'),output);

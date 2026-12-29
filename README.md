@@ -12,6 +12,10 @@ Find the right eight-digit code before you search for a tender. Use a local MCP 
 
 [Filter the 32 lots on GitHub](examples/translation-tenders-2026-12-29.csv) or [download the 29 December 2026 snapshot](https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/language-2026-12-29) with a workbook, an import CSV and separate static calendars for tender and question deadlines. Search the online table for **English to Dutch** to find LOT-0014. Six notices in this snapshot list English as a submission language. The languages required for the work vary by lot. Check the source links for amendments, eligibility and deadlines. Source © European Union, [TED](https://ted.europa.eu/en/legal-notice). We selected lots, condensed the descriptions and converted timestamps to UTC.
 
+## Compare UK Find a Tender deadlines
+
+[UK Deadline Diff](examples/uk-deadline-diff/) is a standalone companion for UK procurement. [View three real date changes](examples/uk-deadline-diff/examples/three-extensions.csv) or [download the offline HTML](https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/uk-diff-v1.0.0). The sample covers seven UK processes as observed on 29 December 2026. Compare a discovery feed with official OCDS releases, inspect the original notices and export tentative calendar events. UK and EU notice numbers can overlap. Keep the two sources separate.
+
 ## A first search
 
 Try this prompt in your MCP client after installation.

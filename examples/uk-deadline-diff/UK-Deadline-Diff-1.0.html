@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; img-src data:; script-src 'sha256-FHGzyzSg1CP1phQ7nFgcXAtmPY50gucEQcbF3hRvqac='; style-src 'sha256-zsev2sOExxwOCMwXtpM2gv8dFfRU64QI6uY1RWGrL0Y='">
+<title>UK Deadline Diff · Kanokeine Tools</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#123336;--green:#075947;--accent:#beea94;--line:#c8d3cd;--muted:#455d60;--paper:#f7f7f0;--white:#fff;--orange:#91331d;color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft Yahei",sans-serif;background:var(--paper)}
+body{margin:0}
+h1,h2,h3,p{margin:0}
+button,select,input{background:white;color:var(--ink);border:1px solid #92aaa4;border-radius:7px;min-height:42px;font:inherit;padding:8px 13px;max-width:100%}
+button{font-size:.9rem;font-weight:655;cursor:pointer}
+button:hover:not(:disabled){background:#eff7ed;border-color:var(--green)}
+button.cta{background:var(--green);color:white;border-color:var(--green)}
+button.cta:hover:not(:disabled){background:#133731}
+button:disabled{opacity:.54;cursor:default}
+:focus-visible{outline:3px solid #bb5900;outline-offset:3px}
+a{color:var(--green);text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:#883a15}
+a.out:after{content:" ↗"}
+.wrap{width:min(1120px,93%);margin-inline:auto}
+header{background:var(--ink);color:white}
+.top,.controls,.actions>div,.source,.export,.export>div,.links,.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.top,.source,.export{justify-content:space-between}
+.top{min-height:65px;padding-block:10px}
+.brand{font-weight:770;letter-spacing:-.025em;display:flex;align-items:center;gap:10px}
+.brand b{font-size:1.45rem;line-height:1;text-align:center;background:var(--accent);color:var(--ink);padding:3px 6px;border-radius:8px}
+#lang{background:transparent;color:white;border-color:#719084;min-height:34px;padding:5px 12px}
+#lang:hover{color:var(--accent)}
+.over,.source,.meta,.numbers span,.stamp,.toolbar label>span{font-weight:660;font-size:.78rem;letter-spacing:.065em}
+.over,.stamp,.toolbar label>span{text-transform:uppercase}
+.controls .over{color:#cdf2e1;margin-right:10px}
+.intro{padding:36px 0 27px;display:grid;grid-template-columns:1.35fr 1fr;gap:34px;align-items:center}
+.intro .over{color:var(--green)}
+h1{font-size:clamp(2rem,4.9vw,3.7rem);letter-spacing:-.057em;line-height:1.07;margin:8px 0 13px}
+.bodytext{max-width:58ch;font-size:1.04rem;color:var(--muted)}
+.note{font-size:.83rem;color:var(--muted);margin:7px 0}
+.source{padding:11px 16px;border-radius:10px 10px 0 0;background:var(--ink);color:white;letter-spacing:.025em}
+.source #mode{color:var(--accent)}
+.numbers{background:white;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:0 0 10px 10px;overflow:hidden}
+.numbers div{padding:15px 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.numbers div:first-child{border:0}
+.numbers span,.toolbar label>span,.stamp{letter-spacing:.015em;color:var(--muted)}
+.numbers strong{font-size:2.25rem;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+#status:empty{display:none}
+#status,#alert{background:#fff0cb;color:#70471c;padding:12px 17px;font-size:.89rem;overflow-wrap:anywhere}
+#alert{background:#fae8df;color:#792914}
+summary{font-weight:660;cursor:pointer}
+.guide{border-bottom:1px solid var(--line);padding:15px 1px;font-size:.92rem}
+.guide summary{color:var(--green)}
+h2{font-size:1.04rem;letter-spacing:-.015em}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;padding:18px 0}
+.steps p,.info p{margin:8px 0}
+code,.mono,time{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;overflow-wrap:anywhere}
+code{font-size:.83rem}
+.toolbar{display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:12px;margin:20px 0 14px}
+.toolbar label>*{width:100%;display:block}
+.toolbar label>span{margin-bottom:5px;letter-spacing:.04em}
+.export strong{font-size:1.08rem}
+article{background:white;border:1px solid var(--line);padding:18px 20px 14px;border-radius:11px;margin:13px 0}
+.meta{font-weight:550;color:var(--muted);letter-spacing:0;line-height:1.65}
+.chip{background:#e8f0ee;color:var(--ink);font-weight:710;padding:3px 10px;border-radius:6px}
+.chip.extended{background:#ddf2cc;color:#155132}
+.chip.urgent{background:#ffe1d6;color:var(--orange)}
+.chip.review{background:#fff0cc;color:#70471c}
+h3{font-size:1.07rem;line-height:1.32;letter-spacing:-.013em;margin:10px 0 4px;overflow-wrap:anywhere}
+.cardrow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:center}
+.dates{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;padding:13px 14px;align-items:center;border-radius:8px;background:#f0f4f1}
+.dates time{font-size:.91rem;display:block;font-weight:680;overflow-wrap:anywhere}
+.stamp{display:block;letter-spacing:.01em;font-size:.78rem;text-transform:none;margin-bottom:4px}
+.mono{font-size:.83rem;letter-spacing:0}
+.links{gap:15px;margin:12px 0 3px;font-size:.88rem;font-weight:620}
+.links a:first-child{font-weight:710}
+.history{border-top:1px solid #e3e8e4;margin-top:12px;padding-top:9px;font-size:.88rem}
+.history summary{color:var(--muted);font-weight:580}
+.trace{display:grid;grid-template-columns:1.05fr .68fr 1.2fr 1fr;gap:10px;padding:10px 0;border-bottom:1px dotted var(--line)}
+.trace>*{overflow-wrap:anywhere}
+.warn{color:var(--orange);font-size:.86rem;margin-top:8px}
+.info,footer{border-top:1px solid var(--line);padding-block:20px;font-size:.87rem;color:var(--muted);margin-top:25px}
+footer{font-size:.79rem}
+#more{margin-bottom:20px}
+.empty{padding:45px;text-align:center;border:1px dashed var(--line);margin-top:20px;border-radius:10px}
+@media(max-width:880px){.intro,.steps,.cardrow{grid-template-columns:1fr;gap:12px}.actions{padding-top:6px}.toolbar{grid-template-columns:1fr 1fr}.toolbar label:first-child{grid-column:1/-1}.trace{grid-template-columns:repeat(2,minmax(0,1fr))}.numbers div{padding:12px}.numbers strong{font-size:1.6rem}.intro{padding-top:24px}}
+@media(max-width:560px){.wrap{width:92%}.controls .over{display:none}.numbers{grid-template-columns:1fr 1fr}.numbers div:nth-child(n+3){border-top:1px solid var(--line)}.numbers div:nth-child(3){border-left:0}.toolbar{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar select{padding:8px 5px;font-size:.94rem}button{font-size:.86rem;padding-inline:10px}article{padding:14px}.dates{padding:10px;gap:6px}.dates time{font-size:.85rem}.links{gap:10px}h3{font-size:1rem}.bodytext{font-size:.95rem}}
+@media print{header,.actions,.toolbar,.export>div,.guide,#more{display:none}body{background:white}.wrap{width:100%}article{break-inside:avoid}.source,.source #mode{color:var(--ink)}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><span class="brand"><b aria-hidden="true">↱</b> Kanokeine Tools</span>
+<div class="controls"><span class="over" data-msg="local"></span><button id="lang" type="button">简体中文</button></div></div></header>
+<main class="wrap">
+<section class="intro">
+<div><p class="over" data-msg="category"></p><h1>UK Deadline Diff</h1><p class="bodytext" data-msg="purpose"></p></div>
+<div class="actions"><div><button id="load" class="cta" data-msg="open"></button><button id="add" data-msg="add"></button><button id="sample" data-msg="sample"></button></div>
+<input id="file" type="file" accept="application/json,.json" multiple hidden>
+<p class="note" data-msg="fileTip"></p></div>
+</section>
+<div class="source"><span id="mode"></span><span id="volume"></span></div>
+<div id="status" role="status" aria-live="polite"></div>
+<div id="alert" role="alert" hidden></div>
+<section class="numbers" aria-labelledby="mode">
+<div><span data-msg="processes"></span><strong id="total"></strong></div>
+<div><span data-msg="moves"></span><strong id="moves"></strong></div>
+<div><span data-msg="cancel"></span><strong id="cancels"></strong></div>
+<div><span data-msg="ready"></span><strong id="ready"></strong></div></section>
+<details class="guide" id="guide"><summary data-msg="guide"></summary>
+<div class="steps">
+<div><h2 data-msg="discover"></h2><p data-msg="feedInfo"></p><code>{"days":1,"upcomingOnly":false}</code>
+<p><a class="out" href="https://rapidapi.com/zouBao/api/uk-find-a-tender-deadline-tracker" target="_blank" rel="noopener noreferrer" data-msg="feedLink"></a></p><p class="note" data-msg="disclosure"></p></div>
+<div><h2 data-msg="confirm"></h2><p data-msg="official"></p><p><a class="out" href="https://www.gov.uk/government/publications/open-contracting" target="_blank" rel="noopener noreferrer" data-msg="sourceLink"></a></p></div>
+<div><h2 data-msg="review"></h2><p data-msg="caution"></p></div>
+</div></details>
+<div class="toolbar">
+<label><span data-msg="search"></span><input id="q" type="search" maxlength="130" autocomplete="off"></label>
+<label><span data-msg="focus"></span><select id="kind"><option value="all" data-msg="all"></option><option value="changed" data-msg="moved"></option><option value="earlier" data-msg="earlier"></option><option value="extended" data-msg="extended"></option><option value="cancelled" data-msg="cancelled"></option><option value="check" data-msg="held"></option><option value="ready" data-msg="ready"></option></select></label>
+<label><span data-msg="timezone"></span><select id="zone"><option>Europe/London</option><option>UTC</option><option>Asia/Shanghai</option><option>America/New_York</option><option>Europe/Berlin</option><option>Asia/Singapore</option></select></label>
+</div>
+<div class="export"><strong id="found" aria-live="polite"></strong><div><button id="summary" data-msg="shortCsv"></button><button id="history" data-msg="longCsv"></button><button id="ics" class="cta" data-msg="ics"></button></div></div>
+<p class="note" data-msg="scope"></p>
+<div id="rows"></div><button id="more" data-msg="more" hidden></button>
+<section class="info"><h2 data-msg="limits"></h2><p data-msg="readme"></p><p data-msg="rules"></p></section>
+</main>
+<footer class="wrap"><p>UK Deadline Diff 1.0 · Kanokeine Tools · <span data-msg="independent"></span></p>
+<p>Cabinet Office, Find a Tender. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener noreferrer">Open Government Licence v3.0</a>. Sample retrieved 29 December 2026. Excerpts only.</p></footer>
+<script>/* UK Deadline Diff, MIT. No I/O, storage, credentials or network here. */
+'use strict';
+const UKDiff = (() => {
+  const root = 'https://www.find-tender.service.gov.uk';
+  const endpoint = root + '/api/1.0/ocdsReleasePackages/';
+  const object = x => x !== null && typeof x === 'object' && !Array.isArray(x);
+  const list = x => Array.isArray(x) ? x : [];
+  const unique = x => [...new Set(x)];
+  const fail = msg => { throw new Error(msg); };
+  const clean = (x,n=500) => {
+    if (x == null) return '';
+    if (!['string','number'].includes(typeof x)) fail('Expected a simple text field.');
+    const s = String(x).normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069\ufeff]/gu,' ').trim();
+    if (s.length>n) fail('One text field is too long. Check the input.');
+    return s;
+  };
+  function validId(s) {return typeof s==='string' && /^ocds-h6vhtk-[a-z0-9]{4,32}$/.test(s)}
+  function noticeUrl(n) {
+    if(typeof n!=='string'||!/^\d{6}-20\d\d$/.test(n)) fail('Expected a UK release ID such as 121663-2026.');
+    return root+'/Notice/'+n;
+  }
+  function source(oid) {
+    if(!validId(oid)) fail('Expected a Find a Tender OCID with prefix ocds-h6vhtk-.');
+    return endpoint+oid;
+  }
+  function when(value) {
+    const s=clean(value,80);
+    if(!s)return {s,kind:'missing',ts:null};
+    const bad={s,kind:'unclear',ts:null};
+    const match=/^((?:19|20|21)\d\d-\d\d-\d\d)(?:T([01]\d|2[0-3]):([0-5]\d):([0-5]\d)(\.\d{1,3})?(Z|[+-](?:(?:0\d|1[0-3]):[0-5]\d|14:00)))?$/.exec(s);
+    if(!match)return bad;
+    const d=new Date(match[1]+'T00:00:00Z');
+    if(!Number.isFinite(+d)||d.toISOString().slice(0,10)!==match[1])return bad;
+    if(!match[2])return {s,kind:'date',ts:null};
+    const ts=Date.parse(s);
+    if(!Number.isFinite(ts)||s.endsWith('-00:00'))return bad;
+    return {s,kind:'time',ts};
+  }
+  const utc=ts=>new Date(ts).toISOString().replace('.000Z','Z');
+  const stamp=d=>d.ts===null?d.s:utc(d.ts);
+  function parse(input) {
+    if(typeof input!=='string')fail('Expected JSON text.');
+    const text=input.replace(/^\uFEFF/,'');
+    try{return JSON.parse(text)}catch{fail('Could not read JSON. Save just the response body, without headers.')}
+  }
+  function fields(t) {
+    return [t.classification,...list(t.additionalClassifications),...list(t.items).flatMap(i=>[i?.classification,...list(i?.additionalClassifications)])]
+      .filter(c=>c?.scheme==='CPV').map(c=>c.id);
+  }
+  function normalize(r,ocds) {
+    if(!object(r))fail('Expected an object for each notice.');
+    const oid=r.ocid,url=source(oid);
+    const id=ocds?r.id:r.notice;
+    const link=noticeUrl(id);
+    if(!ocds && r.sourceUrl!=null && r.sourceUrl!==link)fail('The source link and UK notice ID disagree.');
+    const at=when(ocds?r.date:r.updated);
+    if(at.ts===null)fail('Missing or ambiguous release time on '+id+'.');
+    const t=ocds?(r.tender??{}):r;
+    if(!object(t))fail('Invalid tender on '+id+'.');
+    const tags=ocds?list(r.tag).map(x=>clean(x,50)).sort():[];
+    if(ocds&&!tags.length)fail('Missing release tag on '+id+'.');
+    const tenderTag=tags.some(k=>['tender','tenderUpdate','tenderAmendment','tenderCancellation'].includes(k));
+    const later=tags.some(k=>/^(award|contract|implementation)/.test(k));
+    if(ocds&&!tenderTag&&!later){
+      if(tags.every(k=>/^planning/.test(k)))return null;
+      fail('Unsupported release type on '+id+'. Check the original notice.');
+    }
+    const status=clean(t.status,32).toLowerCase();
+    const cancellation=tags.includes('tenderCancellation')||status==='cancelled'||status==='withdrawn';
+    const due=when(ocds?t.tenderPeriod?.endDate:t.deadline);
+    const cpv=unique((ocds?fields(t):list(t.cpv)).map(x=>clean(x,20)).filter(x=>/^\d{8}$/.test(x))).sort();
+    const title=clean(t.title,3000);
+    const buyer=clean(ocds?r.buyer?.name:t.buyer,600);
+    return {oid,id,at:at.ts,url,link,title,buyer,cpv,tid:ocds?clean(t.id):'',due,status,ocds,tags,cancellation,later};
+  }
+  function decode(doc) {
+    if(doc?.result?.product==='tenders')doc=doc.result;
+    if(doc?.product!=null&&doc.product!=='tenders')fail('Use UK Find a Tender data only.');
+    const ocds=Array.isArray(doc?.releases);
+    if(ocds&&Array.isArray(doc?.results))fail('The file mixes two input formats.');
+    const records=ocds?doc.releases:Array.isArray(doc)?doc:doc?.results;
+    if(!Array.isArray(records))fail('Expected releases, results, or a JSON array of UK rows.');
+    if(records.length>5000)fail('Use up to 5,000 releases in total.');
+    if(!ocds&&doc.returned!=null&&doc.returned!==records.length)fail('The returned count does not match the rows.');
+    if(!ocds&&doc.capped!=null&&typeof doc.capped!=='boolean')fail('Expected a boolean capped flag.');
+    if(!ocds&&doc.scanned!=null&&(!Number.isSafeInteger(doc.scanned)||doc.scanned<records.length))fail('Invalid scanned count.');
+    const rows=records.map(r=>normalize(r,ocds)).filter(Boolean);
+    return {rows,raw:records.length,planning:records.length-rows.length,ocds,
+      capped:ocds?Boolean(doc.links?.next):Boolean(doc.capped||doc.scanned>=50||records.length>=50),
+      unreported:!ocds&&(doc.capped==null||doc.scanned==null)};
+  }
+  function key(r){
+    return JSON.stringify([r.at,r.status,stamp(r.due),r.title,r.buyer,r.cpv]);
+  }
+  // Within an OCID a release ID is immutable. Keep inconsistent copies visible and out of calendars.
+  function distinct(rows) {
+    const ids=new Map();
+    let conflicts=false,repeats=0;
+    for(const r of rows) {
+      const versions=ids.get(r.id)||[];
+      const same=versions.find(x=>key(x)===key(r)&&(!x.ocds||!r.ocds||
+        (x.tid===r.tid&&x.tags.join('|')===r.tags.join('|'))));
+      if(!same) {
+        if(versions.length)conflicts=true;
+        versions.push(r);
+      }else{
+        repeats++;
+        if(r.ocds&&!same.ocds)versions[versions.indexOf(same)]=r;
+      }
+      ids.set(r.id,versions);
+    }
+    const history=[...ids.values()].flat().sort((a,b)=>a.at-b.at||a.id.localeCompare(b.id)||key(a).localeCompare(key(b)));
+    const tied=history.some((x,i)=>i&&history[i-1].at===x.at);
+    const mixed=unique(history.map(x=>x.tid).filter(Boolean)).length>1;
+    return {history,repeats,conflicts,tied,mixed};
+  }
+  function state(r) {
+    if(r.cancellation)return 'cancelled';
+    if(r.later)return 'laterStage';
+    if(r.status!=='active')return 'review';
+    if(r.due.kind!=='time')return r.due.kind;
+    return 'timed';
+  }
+  function compare(history,i) {
+    const r=history[i],p=history[i-1];
+    const next=state(r);
+    if(next!=='timed')return next;
+    if(!p)return 'single';
+    if(state(p)!=='timed')return 'review';
+    return p.due.ts<r.due.ts?'extended':p.due.ts>r.due.ts?'earlier':'same';
+  }
+  function processGroup(rows,now,incomplete) {
+    const {history,repeats,conflicts,tied,mixed}=distinct(rows);
+    const r=history.at(-1),prev=history.at(-2)||null;
+    const reason=conflicts?'conflict':tied?'simultaneous':mixed?'multipleIds':'';
+    const code=reason||compare(history,history.length-1);
+    const stale=r.due.ts!==null&&r.due.ts<=now;
+    const stopBefore=history.slice(0,-1).some(x=>x.cancellation||x.later);
+    const available=['extended','earlier','same','single'].includes(code)&&!stale&&
+      r.ocds&&!stopBefore&&!incomplete&&r.at<=now&&r.due.ts%1000===0;
+    return {oid:r.oid,history,repeats,r,prev,reason,code,stale,stopBefore,available,
+      buyer:history.map(x=>x.buyer).filter(Boolean).at(-1)||'',
+      title:history.map(x=>x.title).filter(Boolean).at(-1)||r.oid,
+      cpv:unique(history.flatMap(x=>x.cpv)).sort()};
+  }
+  const priority=['conflict','simultaneous','multipleIds','cancelled','earlier','extended','date','missing','unclear','review','laterStage','same','single'];
+  function inspect(docs,now=Date.now()) {
+    if(!Array.isArray(docs)||docs.length>100||!Number.isFinite(now))fail('Use at most 100 input files and a valid time.');
+    const packs=docs.map(decode),groups=new Map();
+    const raw=packs.reduce((n,p)=>n+p.raw,0);
+    if(raw>5000)fail('Use up to 5,000 releases in total.');
+    for(const p of packs)for(const r of p.rows){
+      if(!groups.has(r.oid))groups.set(r.oid,[]);
+      groups.get(r.oid).push(r);
+    }
+    const incomplete=packs.some(p=>p.ocds&&p.capped);
+    const entries=[...groups.values()].map(rows=>processGroup(rows,now,incomplete));
+    entries.sort((a,b)=>priority.indexOf(a.code)-priority.indexOf(b.code)||
+      (a.r.due.ts??Infinity)-(b.r.due.ts??Infinity)||a.oid.localeCompare(b.oid));
+    return {entries,raw,incomplete,now,planning:packs.reduce((n,p)=>n+p.planning,0),
+      capped:packs.filter(p=>p.capped).length,unreported:packs.filter(p=>p.unreported).length,
+      feeds:packs.filter(p=>!p.ocds).length,repeats:entries.reduce((n,p)=>n+p.repeats,0)};
+  }
+  // Guard spreadsheet imports even with whitespace, full-width operators or direction controls.
+  function cell(v) {
+    let s=String(v??'').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069\ufeff]/gu,' ');
+    if(/^\s*[=+\-@]/u.test(s.normalize('NFKC')))s="'"+s;
+    return '"'+s.replaceAll('"','""')+'"';
+  }
+  function toCsv(grid){return '\uFEFF'+grid.map(row=>row.map(cell).join(',')).join('\r\n')+'\r\n'}
+  function csv(entries,all=false) {
+    const grid=[['uk_ocid','uk_release','published_utc','buyer','title','cpv_codes','signal','status','tags',
+      'previous_release','previous_end','observed_end','end_kind','observed_end_utc','input_shape','uk_notice_url','uk_process_json']];
+    for(const g of entries)for(let i=all?0:g.history.length-1;i<g.history.length;i++) {
+      const r=g.history[i],p=g.reason?null:g.history[i-1];
+      grid.push([g.oid,r.id,utc(r.at),r.buyer,r.title,r.cpv.join(' '),g.reason||compare(g.history,i),r.status,
+        r.tags.join(' '),p?.id,p?.due.s,r.due.s,r.due.kind,r.due.ts===null?'':utc(r.due.ts),
+        r.ocds?'ocds':'tracker',r.link,r.url]);
+    }
+    return toCsv(grid);
+  }
+  function icalText(s){return String(s).replaceAll('\\','\\\\').replaceAll(';','\\;').replaceAll(',','\\,').replace(/\r\n|\r|\n/g,'\\n')}
+  function fold(s) {
+    const enc=new TextEncoder();
+    let size=0,res='';
+    for(const cp of s) {
+      const n=enc.encode(cp).length;
+      if(size+n>75){res+='\r\n ';size=1}
+      res+=cp;size+=n;
+    }
+    return res;
+  }
+  function calendar(groups,now=Date.now()) {
+    const out=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Kanokeine Tools//UK Deadline Diff 1.0//EN','CALSCALE:GREGORIAN'];
+    const date=t=>new Date(t).toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+    const seen=new Set();
+    if(!Number.isFinite(now))fail('Invalid export time.');
+    for(const g of groups){
+      if(!g.available||g.r.due.ts<=now||g.r.at>now||seen.has(g.oid))continue;
+      seen.add(g.oid);
+      const r=g.r;
+      out.push('BEGIN:VEVENT','UID:ukdd-'+g.oid+'@kanokeine.github.io',
+        'DTSTAMP:'+date(now),'LAST-MODIFIED:'+date(r.at),
+        'DTSTART:'+date(r.due.ts),'TRANSP:TRANSPARENT','STATUS:TENTATIVE',
+        'SUMMARY:'+icalText('Review UK deadline | '+g.title),
+        'DESCRIPTION:'+icalText('Check current buyer documents before bidding.\n'+
+          (g.buyer?g.buyer+'\n':'')+r.id+' | '+g.oid+'\n'+r.link+
+          '\nCabinet Office, Find a Tender. Contains public sector information licensed under the Open Government Licence v3.0.'),
+        'URL:'+r.link,'END:VEVENT');
+    }
+    out.push('END:VCALENDAR');
+    return seen.size?out.map(fold).join('\r\n')+'\r\n':'';
+  }
+  function filter(entries,q='',kind='all') {
+    const terms=q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    return entries.filter(e=>{
+      const text=[e.oid,e.title,e.buyer,...e.cpv,...e.history.flatMap(x=>[x.id,x.title,x.buyer])].join(' ').toLowerCase();
+      if(!terms.every(s=>text.includes(s)))return false;
+      if(kind==='changed')return ['extended','earlier'].includes(e.code);
+      if(kind==='check')return !e.available;
+      if(kind==='ready')return e.available;
+      return kind==='all'||kind===e.code;
+    });
+  }
+  return {inspect,parse,when,stamp,utc,validId,source,noticeUrl,calendar,csv,compare,filter};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=UKDiff;
+
+const words={
+ local:['Offline · no sign-in','本地处理 · 无需登录'],category:['Find a Tender · UK','英国公共采购 · Find a Tender'],
+ purpose:['Which deadlines moved? Compare UK notices for the same procurement and open the evidence behind each change.','按采购项目比对前后公告。找出提前和延期的截止时间，逐条查看原始依据。'],
+ open:['Open JSON','打开 JSON'],add:['Add history','补充历史'],sample:['Reset demo','还原示例'],
+ fileTip:['Open replaces the current data. Add combines files. Local JSON only, up to 12 MiB and 5,000 records.','打开会替换当前数据，补充会合并记录。仅在本机处理，最多 12 MiB 和 5,000 条。'],
+ processes:['Processes','采购项目'],moves:['Deadlines moved','截止时间变化'],cancel:['Cancellation signals','取消信号'],ready:['Calendar candidates','日历候选'],
+ guide:['How do I check my own notices?','怎样复核自己的公告？'],
+ discover:['1. Make a shortlist','1. 准备候选清单'],
+ feedInfo:['Open saved Find a Tender OCDS JSON, or use our optional UK tracker to discover notices. Save the full POST /v1/tenders response as a .json file. Example body','可直接打开英国政府 OCDS 公告包。也可用我们的英国招标接口找项目，将 POST /v1/tenders 的完整响应存成 .json。请求正文可用'],
+ feedLink:['UK Find a Tender Deadline Tracker','英国招标接口与试用方案'],
+ disclosure:['Our RapidAPI listing has free and paid plans. Check quotas first. One page covers up to 50 initial releases. It can miss later changes. No keys go in this file.','这是我们的 RapidAPI 商品，含免费和付费方案。先看额度。单页最多 50 条初始招标公告，可能遗漏后续变更。不要在这里输入密钥。'],
+ confirm:['2. Add official history','2. 补充官方历史'],
+ official:['For each shortlisted process, follow “Official JSON” and save the response. Use Add history to merge those files. You can also open a saved UK release package directly. Check for further pages.','点击项目下方的“官方 JSON”，保存响应，再用“补充历史”合并文件。也可直接打开保存的英国公告包。注意检查后续分页。'],
+ sourceLink:['Find a Tender data guide','英国政府数据指南'],
+ review:['3. Verify before exporting','3. 导出前复核'],
+ caution:['Open the latest notice and check the buyer portal. Dates, participation stages and lots can differ. A missing row is never proof of cancellation. Review the full history if dates disagree.','打开最新公告和采购方页面，核实报名、投标、分标段的时间。缺少记录不能证明取消。遇到不一致时查看全部历史。'],
+ search:['Search all versions','搜索所有版本'],placeholder:['Buyer, title, CPV, OCID or release ID','采购方、标题、CPV、OCID 或公告号'],
+ focus:['Show','筛选'],all:['All processes','全部项目'],moved:['Deadlines moved','时间有变'],held:['Check manually','需人工复核'],
+ timezone:['Display time zone','显示时区'],shortCsv:['Summary CSV','汇总 CSV'],longCsv:['History CSV','历史 CSV'],ics:['Calendar','日历'],
+ scope:['Exports cover all matches, including hidden pages. CSV preserves original timestamps. The calendar includes eligible future times only.','导出包含所有符合条件的项目，含后续页。CSV 保留原始时间，日历只含符合条件且未过期的明确时刻。'],
+ more:['Show more','显示更多'],limits:['Before you rely on these dates','使用时请注意'],
+ readme:['This view compares tenderPeriod.endDate on the latest two observed releases by OCID. Dates without an exact time, partial updates, missing fields, different tender IDs and apparent cancellations need review. The tool does not reconstruct omitted fields.','按 OCID 比对最近两条已观察公告的 tenderPeriod.endDate。无具体时刻、部分更新、字段缺失、标识冲突和疑似取消都需复核。工具不会自行补全缺失的截止时间。'],
+ rules:['Calendars are static and tentative. Recheck sources and remove superseded events yourself. Only an active, unambiguous timestamp from an OCDS-shaped release is eligible. Files are read locally and are not authenticated. No live feed, reminders or automatic updates.','日历是静态的暂定事件。请在原站复查，手动清除过时事件。仅接受 OCDS 格式、状态有效且时刻明确的记录。文件仅在本机读取，未校验发布者身份。无自动刷新或提醒。'],
+ independent:['Independent tool. No government affiliation.','独立工具，与政府机构无隶属关系。'],
+ single:['One observation','单条记录'],earlier:['Moved earlier','提前'],extended:['Extended','延期'],same:['Same time','时间不变'],
+ date:['Date only','仅日期'],unclear:['Time unclear','时间不明'],missing:['Deadline missing','缺少截止时间'],
+ cancelled:['Cancellation signal','取消信号'],laterStage:['Later stage','后续采购阶段'],reviewStatus:['Check status','核实状态'],
+ conflict:['Conflicting copies','同号内容冲突'],simultaneous:['Tied release times','发布时间并列'],multipleIds:['Different tender IDs','采购编号不同'],
+ sampleInfo:['Sample · 29 Dec 2026','样例 · 2026 年 12 月 29 日'],own:['Your JSON · stored in memory only','导入数据 · 仅保存在内存中'],
+ saved:['These are historical excerpts. Open the source to check subsequent changes.','样例为历史摘录。请到原站核对后续变化。'],
+ feedWarning:['A tracker page can miss updates. Add official process history for each candidate.','单页接口可能遗漏更新。请按项目补充官方历史。'],
+ next:['An official file has another page. Calendar export is paused. Get a full file for each process.','官方数据含后续页。日历导出已暂停，请获取各项目完整历史。'],
+ reports:[' files lack scan totals.',' 个文件缺少扫描总量。'],capped:[' inputs may be truncated.',' 个输入可能未覆盖全部数据。'],
+ previous:['Previous end','上次截止'],latest:['Observed end','本次截止'],notKnown:['Not stated','未给出'],records:[' releases',' 条记录'],
+ notice:['Observed notice','本次公告'],old:['Previous notice','上次公告'],source:['Official JSON','官方 JSON'],see:['View history','查看历史'],
+ noAuto:['Calendar withheld. Check the source.','未导出日历，请在原站核查。'],expired:['Time passed','已过期'],
+ blocked:['No single version chosen. Check all linked records.','未选定唯一版本。请核实全部关联记录。'],
+ noRows:['No matching records. Try a wider filter or check source coverage.','没有匹配记录。请放宽筛选范围或检查数据覆盖。'],
+ inputFail:['Import failed. Existing data kept.','导入失败，已保留原数据。'],tooLarge:['Use at most 100 files, 12 MiB and 5,000 records.','最多 100 个文件、12 MiB 和 5,000 条记录。'],
+ timeCheck:['Recheck changes and remove outdated calendar entries. A static ICS file will not update an existing event reliably. Download the file?','请复核变更并移除过期事件。导入静态 ICS 不一定会更新旧日历。继续下载文件吗？'],
+ sampleWarning:['The demo will be replaced by your own data. Use Open JSON first.','示例不会混入导入数据。请先用“打开 JSON”替换示例。'],
+ sourceLabel:['Source time','原始时间'],stampLabel:['Published (UTC)','发布时刻（UTC）'],out:[' of ',' / '],matched:[' matching processes',' 个匹配项目']
+};
+
+const example={"credit":"Contains public sector information licensed under the Open Government Licence v3.0. Cabinet Office, Find a Tender, retrieved 29 December 2026. Selected fields only.","license":"https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/","releases":[{"ocid":"ocds-h6vhtk-07c9bd","id":"114453-2026","date":"2026-12-03T09:57:51Z","tag":["tender"],"tender":{"title":"Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms","id":"003622","tenderPeriod":{"endDate":"2027-01-13T23:59:59Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"48000000"},{"scheme":"CPV","id":"72000000"}]}]},"buyer":{"name":"Durham County Council"}},{"ocid":"ocds-h6vhtk-07c9bd","id":"121663-2026","date":"2026-12-22T17:08:12Z","tag":["tenderUpdate"],"tender":{"title":"Contract for the Design, Development, Migration, Hosting and Support for Visit County Durham's Destination Websites and Digital Platforms","id":"003622","tenderPeriod":{"endDate":"2027-01-27T10:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"48000000"},{"scheme":"CPV","id":"72000000"}]}]},"buyer":{"name":"Durham County Council"}},{"ocid":"ocds-h6vhtk-07896c","id":"109124-2026","date":"2026-11-18T09:31:51Z","tag":["tender"],"tender":{"title":"Southwark Works - employment support services","id":"DN832889","tenderPeriod":{"endDate":"2027-01-11T12:00:00+00:00"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"98000000"},{"scheme":"CPV","id":"85000000"}]},{"id":"2","additionalClassifications":[{"scheme":"CPV","id":"98000000"},{"scheme":"CPV","id":"85000000"}]}]},"buyer":{"name":"London Borough of Southwark"}},{"ocid":"ocds-h6vhtk-07896c","id":"121595-2026","date":"2026-12-22T15:56:41Z","tag":["tenderUpdate"],"tender":{"title":"Southwark Works - employment support services","id":"DN832889","tenderPeriod":{"endDate":"2027-01-25T12:00:00+00:00"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"98000000"},{"scheme":"CPV","id":"85000000"}]},{"id":"2","additionalClassifications":[{"scheme":"CPV","id":"98000000"},{"scheme":"CPV","id":"85000000"}]}]},"buyer":{"name":"London Borough of Southwark"}},{"ocid":"ocds-h6vhtk-05ae7d","id":"086439-2026","date":"2026-09-11T13:58:52+01:00","tag":["planningUpdate"],"tender":{"title":"Technology Enabled Community Care (TECC)","id":"Project_1603","status":"planning","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"33196100"},{"scheme":"CPV","id":"33197000"},{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"50312600"}]}]},"buyer":{"name":"SUPPLY CHAIN COORDINATION LIMITED"}},{"ocid":"ocds-h6vhtk-05ae7d","id":"111769-2026","date":"2026-11-25T15:27:51Z","tag":["tender"],"tender":{"title":"Technology Enabled Community Care (TECC)","id":"Project_1603","tenderPeriod":{"endDate":"2027-01-07T15:00:00+00:00"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"33197000"},{"scheme":"CPV","id":"48180000"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"33196100"},{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"35125100"},{"scheme":"CPV","id":"50312600"},{"scheme":"CPV","id":"35125300"}]},{"id":"2","additionalClassifications":[{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196100"}]},{"id":"3","additionalClassifications":[{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"35125100"},{"scheme":"CPV","id":"35125000"},{"scheme":"CPV","id":"35125300"},{"scheme":"CPV","id":"32323500"},{"scheme":"CPV","id":"48180000"},{"scheme":"CPV","id":"33197000"},{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196100"},{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"50312600"}]},{"id":"4","additionalClassifications":[{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"35125000"},{"scheme":"CPV","id":"48180000"},{"scheme":"CPV","id":"50312600"}]}]},"buyer":{"name":"SUPPLY CHAIN COORDINATION LIMITED"}},{"ocid":"ocds-h6vhtk-05ae7d","id":"121588-2026","date":"2026-12-22T15:52:28Z","tag":["tenderUpdate"],"tender":{"title":"Technology Enabled Community Care (TECC)","id":"Project_1603","tenderPeriod":{"endDate":"2027-01-14T15:00:00+00:00"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"33197000"},{"scheme":"CPV","id":"48180000"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"33196100"},{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"35125100"},{"scheme":"CPV","id":"50312600"},{"scheme":"CPV","id":"35125300"}]},{"id":"2","additionalClassifications":[{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196100"}]},{"id":"3","additionalClassifications":[{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"35125100"},{"scheme":"CPV","id":"35125000"},{"scheme":"CPV","id":"35125300"},{"scheme":"CPV","id":"32323500"},{"scheme":"CPV","id":"48180000"},{"scheme":"CPV","id":"33197000"},{"scheme":"CPV","id":"33196000"},{"scheme":"CPV","id":"33196100"},{"scheme":"CPV","id":"33196200"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"50312600"}]},{"id":"4","additionalClassifications":[{"scheme":"CPV","id":"35121700"},{"scheme":"CPV","id":"32571000"},{"scheme":"CPV","id":"35125000"},{"scheme":"CPV","id":"48180000"},{"scheme":"CPV","id":"50312600"}]}]},"buyer":{"name":"SUPPLY CHAIN COORDINATION LIMITED"}},{"ocid":"ocds-h6vhtk-07d6fa","id":"120481-2026","date":"2026-12-18T15:16:18Z","tag":["award","contract"],"tender":{"title":"Provision of Travel and Venue Solutions","id":"AFRS12-2026-23","status":"complete"},"buyer":{"name":"Avon Fire Authority"}},{"ocid":"ocds-h6vhtk-07d6fa","id":"121618-2026","date":"2026-12-22T16:20:05Z","tag":["tenderCancellation"],"tender":{"title":"Provision of Travel and Venue Solutions","id":"AFRS12-2026-23"}},{"ocid":"ocds-h6vhtk-07db34","id":"122414-2026","date":"2026-12-24T16:11:50Z","tag":["tender"],"tender":{"title":"Morden Parade Restoration","id":"ocds-h6vhtk-07db34","tenderPeriod":{"endDate":"2027-01-14"},"status":"active","classification":{"scheme":"CPV","id":"71000000"},"items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"71000000"},{"scheme":"CPV","id":"71200000"},{"scheme":"CPV","id":"71220000"},{"scheme":"CPV","id":"71221000"},{"scheme":"CPV","id":"71222000"},{"scheme":"CPV","id":"71222100"},{"scheme":"CPV","id":"71222200"},{"scheme":"CPV","id":"71223000"}]}]},"buyer":{"name":"London Borough of Merton"}},{"ocid":"ocds-h6vhtk-07d2f8","id":"118698-2026","date":"2026-12-15T14:30:46Z","tag":["tender"],"tender":{"title":"Portable & Fixed Appliance Testing (PAT)","id":"CBMDC100116929","tenderPeriod":{"endDate":"2027-01-27T16:00:00+00:00"},"status":"active","items":[{"id":"LOT-0001","additionalClassifications":[{"scheme":"CPV","id":"71632000"},{"scheme":"CPV","id":"71630000"}]},{"id":"LOT-0002","additionalClassifications":[{"scheme":"CPV","id":"71632000"},{"scheme":"CPV","id":"71630000"}]}]},"buyer":{"name":"City of Bradford Metropolitan District Council"}},{"ocid":"ocds-h6vhtk-07d2f8","id":"121608-2026","date":"2026-12-22T16:06:43Z","tag":["tenderUpdate"],"tender":{"title":"Portable & Fixed Appliance Testing (PAT)","id":"CBMDC100116929","tenderPeriod":{"endDate":"2027-01-27T16:00:00+00:00"},"status":"active","items":[{"id":"LOT-0001","additionalClassifications":[{"scheme":"CPV","id":"71632000"},{"scheme":"CPV","id":"71630000"}]},{"id":"LOT-0002","additionalClassifications":[{"scheme":"CPV","id":"71632000"},{"scheme":"CPV","id":"71630000"}]}]},"buyer":{"name":"City of Bradford Metropolitan District Council"}},{"ocid":"ocds-h6vhtk-07c1c8","id":"110807-2026","date":"2026-11-23T17:21:13Z","tag":["tender"],"tender":{"title":"Public Conveniences Cleaning and Securing Services Contract","id":"ITT-001_11/2026","tenderPeriod":{"endDate":"2027-01-08T12:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"90911000"}]}]},"buyer":{"name":"Swanage Town Council"}},{"ocid":"ocds-h6vhtk-07c1c8","id":"112827-2026","date":"2026-11-28T18:15:01Z","tag":["tenderUpdate"],"tender":{"title":"Public Conveniences Cleaning and Securing Services Contract","id":"ITT-001_11/2026","tenderPeriod":{"endDate":"2027-01-08T12:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"90911000"}]}]},"buyer":{"name":"Swanage Town Council"}},{"ocid":"ocds-h6vhtk-07c1c8","id":"115303-2026","date":"2026-12-04T15:47:42Z","tag":["tenderUpdate"],"tender":{"title":"Public Conveniences Cleaning and Securing Services Contract","id":"ITT-001_11/2026","tenderPeriod":{"endDate":"2027-01-08T12:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"90911000"}]}]},"buyer":{"name":"Swanage Town Council"}},{"ocid":"ocds-h6vhtk-07c1c8","id":"117318-2026","date":"2026-12-10T16:49:38Z","tag":["tenderUpdate"],"tender":{"title":"Public Conveniences Cleaning and Securing Services Contract","id":"ITT-001_11/2026","tenderPeriod":{"endDate":"2027-01-08T12:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"90911000"}]}]},"buyer":{"name":"Swanage Town Council"}},{"ocid":"ocds-h6vhtk-07c1c8","id":"120620-2026","date":"2026-12-18T18:09:32Z","tag":["tenderUpdate"],"tender":{"title":"Public Conveniences Cleaning and Securing Services Contract","id":"ITT-001_11/2026","tenderPeriod":{"endDate":"2027-01-08T12:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"90911000"}]}]},"buyer":{"name":"Swanage Town Council"}},{"ocid":"ocds-h6vhtk-07c1c8","id":"122365-2026","date":"2026-12-24T12:44:44Z","tag":["tenderUpdate"],"tender":{"title":"Public Conveniences Cleaning and Securing Services Contract","id":"ITT-001_11/2026","tenderPeriod":{"endDate":"2027-01-08T12:00:00Z"},"status":"active","items":[{"id":"1","additionalClassifications":[{"scheme":"CPV","id":"90911000"}]}]},"buyer":{"name":"Swanage Town Council"}}]};
+(() => {
+  const $=id=>document.getElementById(id);
+  const D=UKDiff;
+  let zh=false,docs=[example],own=false,size=0,append=false,visible=24,readVersion=0;
+  let result=D.inspect(docs);
+  const tr=k=>words[k==='reviewSignal'?'reviewStatus':k][Number(zh)];
+  const signal=k=>tr(k==='review'?'reviewSignal':k);
+  const el=(tag,cls,text)=>{
+    const e=document.createElement(tag);
+    if(cls)e.className=cls;
+    if(text!==undefined)e.textContent=text;
+    return e;
+  };
+  const link=(url,title)=>{
+    const a=el('a','out',title);
+    a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;
+  };
+  function local(d,fmt) {
+    if(d.ts===null)return d.s||tr('notKnown');
+    const parts=Object.fromEntries(fmt.formatToParts(d.ts).map(o=>[o.type,o.value]));
+    const ms=d.ts%1000?'.'+String(new Date(d.ts).getUTCMilliseconds()).padStart(3,'0'):'';
+    return parts.year+'-'+parts.month+'-'+parts.day+' '+parts.hour+':'+parts.minute+':'+parts.second+ms;
+  }
+  function whenBox(x,name,fmt){
+    const col=el('div');
+    col.append(el('span','stamp',tr(name)));
+    const t=el('time','',x?local(x.due,fmt):'—');
+    if(x&&x.due.ts!==null)t.dateTime=D.utc(x.due.ts);
+    if(x)t.title=x.due.s;
+    col.append(t);
+    return col;
+  }
+  function card(g,fmt){
+    const r=g.r,article=el('article'),meta=el('div','meta');
+    let tone=g.code==='extended'?'extended':['earlier','cancelled'].includes(g.code)?'urgent':g.available?'':'review';
+    meta.append(el('b','chip '+tone,signal(g.code)),el('span','mono',g.oid),el('span','',g.history.length+tr('records')));
+    if(!g.reason&&g.stale)meta.append(el('span','chip',tr('expired')));
+    const row=el('div','cardrow'),what=el('div');
+    what.append(el('h3','',g.title),el('p','note',g.buyer||'—'));
+    if(g.cpv.length)what.append(el('p','mono','CPV  '+g.cpv.slice(0,4).join(' · ')+(g.cpv.length>4?' +'+(g.cpv.length-4):'')));
+    const dates=el('div','dates');
+    if(!g.reason)dates.append(whenBox(g.prev,'previous',fmt),el('span','','→'),whenBox(r,'latest',fmt));
+    row.append(what,g.reason?el('p','warn',tr('blocked')):dates);
+    article.append(meta,row);
+    if(!g.available&&!g.stale&&!g.reason)article.append(el('p','warn',tr('noAuto')));
+    const links=el('div','links');
+    if(!g.reason){
+      links.append(link(r.link,tr('notice')+' '+r.id));
+      if(g.prev)links.append(link(g.prev.link,tr('old')+' '+g.prev.id));
+    }
+    links.append(link(r.url,tr('source')));
+    const history=el('details','history');
+    history.append(el('summary','',tr('see')));
+    if(g.reason)history.open=true;
+    const head=el('div','trace');
+    for(const title of [tr('stampLabel'),'ID',tr('sourceLabel'),tr('focus')])head.append(el('b','stamp',title));
+    history.append(head);
+    for(let i=g.history.length-1;i>=0;i--){
+      const x=g.history[i],line=el('div','trace');
+      const tag=[x.status,x.tags.join(', ')].filter(Boolean).join(' · ');
+      line.append(el('span','mono',D.utc(x.at)),link(x.link,x.id),el('span','mono',x.due.s||'—'),el('span','',signal(g.reason||D.compare(g.history,i))+(tag?' · '+tag:'')));
+      history.append(line);
+      if(g.reason||x.title!==g.title||x.buyer!==g.buyer){
+        history.append(el('p','note',[x.buyer,x.title,x.tid,x.cpv.join(' ')].filter(Boolean).join(' · ')));
+      }
+    }
+    article.append(links,history);
+    return article;
+  }
+  const current=()=>D.filter(result.entries,$('q').value,$('kind').value);
+  function render() {
+    const r=result,entries=current(),ready=entries.filter(g=>g.available).length;
+    const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:$('zone').value,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
+    $('mode').textContent=tr(own?'own':'sampleInfo');
+    $('volume').textContent=zh?'原始记录 '+r.raw+' · 跳过规划 '+r.planning+' · 合并重复 '+r.repeats:
+      r.raw+' records · '+r.planning+' planning skipped · '+r.repeats+' duplicates merged';
+    const notes=[];
+    if(!own)notes.push(tr('saved'));
+    if(r.feeds)notes.push(tr('feedWarning'));
+    if(r.capped)notes.push(r.capped+tr('capped'));
+    if(r.unreported)notes.push(r.unreported+tr('reports'));
+    if(r.incomplete)notes.push(tr('next'));
+    $('status').textContent=notes.join(' ');
+    $('total').textContent=r.entries.length;
+    $('moves').textContent=D.filter(r.entries,'','changed').length;
+    $('cancels').textContent=D.filter(r.entries,'','cancelled').length;
+    $('ready').textContent=D.filter(r.entries,'','ready').length;
+    $('found').textContent=entries.length+tr('out')+r.entries.length+tr('matched');
+    $('ics').textContent=tr('ics')+' · '+ready;
+    $('ics').disabled=!ready;
+    $('summary').disabled=$('history').disabled=!entries.length;
+    $('add').disabled=!own;$('add').title=own?'':tr('sampleWarning');
+    $('rows').replaceChildren();
+    if(!entries.length)$('rows').append(el('p','empty',tr('noRows')));
+    for(const g of entries.slice(0,visible))$('rows').append(card(g,fmt));
+    $('more').hidden=entries.length<=visible;
+  }
+  function language(){
+    document.documentElement.lang=zh?'zh-CN':'en';
+    for(const e of document.querySelectorAll('[data-msg]'))e.textContent=tr(e.dataset.msg);
+    $('lang').textContent=zh?'English':'简体中文';
+    $('q').placeholder=tr('placeholder');
+    render();
+  }
+  function refresh(){result=D.inspect(docs);visible=24;render()}
+  function reset(){ $('q').value='';$('kind').value='all';$('alert').hidden=true;visible=24;render() }
+  function showError(t){$('alert').textContent=t;$('alert').hidden=false}
+  async function importFiles(files,add) {
+    const token=++readVersion;
+    try{
+      const bytes=(add?size:0)+files.reduce((n,f)=>n+f.size,0);
+      if(bytes>12*1024*1024||files.length+(add?docs.length:0)>100)throw Error(tr('tooLarge'));
+      const decoded=add?docs.slice():[];
+      for(const f of files){
+        const data=await f.arrayBuffer();
+        if(token!==readVersion)return;
+        decoded.push(D.parse(new TextDecoder('utf-8',{fatal:true}).decode(data)));
+      }
+      const inspected=D.inspect(decoded);
+      if(token!==readVersion)return;
+      size=bytes;docs=decoded;own=true;result=inspected;reset();
+    }catch(e){if(token===readVersion)showError(tr('inputFail')+' '+e.message)}
+  }
+  function save(type) {
+    const now=Date.now();
+    result=D.inspect(docs,now);
+    const selected=current(),ics=type==='calendar';
+    const data=ics?D.calendar(selected,now):D.csv(selected,type==='history');
+    if(!selected.length||!data){render();return}
+    if(ics&&!window.confirm(tr('timeCheck')))return;
+    const mime=ics?'text/calendar':'text/csv';
+    const blob=new Blob([data],{type:mime+';charset=utf-8'});
+    const a=document.createElement('a');
+    a.download='UK-'+(own?'':'sample-')+type+(ics?'.ics':'.csv');
+    const url=URL.createObjectURL(blob);
+    a.href=url;
+    document.body.append(a);
+    a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),12000);
+  }
+  $('lang').onclick=()=>{zh=!zh;language()};
+  $('load').onclick=()=>{append=false;$('file').click()};
+  $('add').onclick=()=>{append=true;$('file').click()};
+  $('file').onchange=()=>{
+    const files=Array.from($('file').files);$('file').value='';
+    if(files.length)return importFiles(files,append&&own);
+  };
+  $('sample').onclick=()=>{readVersion++;own=false;size=0;docs=[example];result=D.inspect(docs);reset()};
+  $('more').onclick=()=>{visible+=24;render()};
+  $('q').oninput=()=>{visible=24;render()};
+  $('kind').onchange=refresh;
+  $('zone').onchange=refresh;
+  for(const [id,type] of [['summary','list'],['history','history'],['ics','calendar']])$(id).onclick=()=>save(type);
+  language();
+})();
+</script>
+</body>
+</html>

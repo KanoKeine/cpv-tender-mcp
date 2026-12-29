@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; img-src data:; script-src 'sha256-@@JS_HASH@@'; style-src 'sha256-@@STYLE_HASH@@'">
+<title>UK Deadline Diff · Kanokeine Tools</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap top"><span class="brand"><b aria-hidden="true">↱</b> Kanokeine Tools</span>
+<div class="controls"><span class="over" data-msg="local"></span><button id="lang" type="button">简体中文</button></div></div></header>
+<main class="wrap">
+<section class="intro">
+<div><p class="over" data-msg="category"></p><h1>UK Deadline Diff</h1><p class="bodytext" data-msg="purpose"></p></div>
+<div class="actions"><div><button id="load" class="cta" data-msg="open"></button><button id="add" data-msg="add"></button><button id="sample" data-msg="sample"></button></div>
+<input id="file" type="file" accept="application/json,.json" multiple hidden>
+<p class="note" data-msg="fileTip"></p></div>
+</section>
+<div class="source"><span id="mode"></span><span id="volume"></span></div>
+<div id="status" role="status" aria-live="polite"></div>
+<div id="alert" role="alert" hidden></div>
+<section class="numbers" aria-labelledby="mode">
+<div><span data-msg="processes"></span><strong id="total"></strong></div>
+<div><span data-msg="moves"></span><strong id="moves"></strong></div>
+<div><span data-msg="cancel"></span><strong id="cancels"></strong></div>
+<div><span data-msg="ready"></span><strong id="ready"></strong></div></section>
+<details class="guide" id="guide"><summary data-msg="guide"></summary>
+<div class="steps">
+<div><h2 data-msg="discover"></h2><p data-msg="feedInfo"></p><code>{"days":1,"upcomingOnly":false}</code>
+<p><a class="out" href="https://rapidapi.com/zouBao/api/uk-find-a-tender-deadline-tracker" target="_blank" rel="noopener noreferrer" data-msg="feedLink"></a></p><p class="note" data-msg="disclosure"></p></div>
+<div><h2 data-msg="confirm"></h2><p data-msg="official"></p><p><a class="out" href="https://www.gov.uk/government/publications/open-contracting" target="_blank" rel="noopener noreferrer" data-msg="sourceLink"></a></p></div>
+<div><h2 data-msg="review"></h2><p data-msg="caution"></p></div>
+</div></details>
+<div class="toolbar">
+<label><span data-msg="search"></span><input id="q" type="search" maxlength="130" autocomplete="off"></label>
+<label><span data-msg="focus"></span><select id="kind"><option value="all" data-msg="all"></option><option value="changed" data-msg="moved"></option><option value="earlier" data-msg="earlier"></option><option value="extended" data-msg="extended"></option><option value="cancelled" data-msg="cancelled"></option><option value="check" data-msg="held"></option><option value="ready" data-msg="ready"></option></select></label>
+<label><span data-msg="timezone"></span><select id="zone"><option>Europe/London</option><option>UTC</option><option>Asia/Shanghai</option><option>America/New_York</option><option>Europe/Berlin</option><option>Asia/Singapore</option></select></label>
+</div>
+<div class="export"><strong id="found" aria-live="polite"></strong><div><button id="summary" data-msg="shortCsv"></button><button id="history" data-msg="longCsv"></button><button id="ics" class="cta" data-msg="ics"></button></div></div>
+<p class="note" data-msg="scope"></p>
+<div id="rows"></div><button id="more" data-msg="more" hidden></button>
+<section class="info"><h2 data-msg="limits"></h2><p data-msg="readme"></p><p data-msg="rules"></p></section>
+</main>
+<footer class="wrap"><p>UK Deadline Diff 1.0 · Kanokeine Tools · <span data-msg="independent"></span></p>
+<p>Cabinet Office, Find a Tender. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener noreferrer">Open Government Licence v3.0</a>. Sample retrieved 29 December 2026. Excerpts only.</p></footer>
+<script>@@JS@@</script>
+</body>
+</html>
