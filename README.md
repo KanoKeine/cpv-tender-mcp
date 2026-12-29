@@ -8,7 +8,7 @@ Find the right eight-digit code before you search for a tender. Use a local MCP 
 
 ## Example for translation agencies
 
-[Get the 29 December 2026 language services sample](https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/language-2026-12-29) with a workbook, a CSV and separate static calendars for tender and question deadlines. Start with the Lots sheet and filter for Dutch. The sample links each lot to its original TED notice. Six notices in this snapshot list English as a submission language. The languages required for the work vary by lot. Verify updates and eligibility on the linked buyer pages.
+[Filter the 32 lots on GitHub](examples/translation-tenders-2026-12-29.csv) or [download the 29 December 2026 snapshot](https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/language-2026-12-29) with a workbook, an import CSV and separate static calendars for tender and question deadlines. Search the online table for **English to Dutch** to find LOT-0014. Six notices in this snapshot list English as a submission language. The languages required for the work vary by lot. Check the source links for amendments, eligibility and deadlines. Source © European Union, [TED](https://ted.europa.eu/en/legal-notice). We selected lots, condensed the descriptions and converted timestamps to UTC.
 
 ## A first search
 
