@@ -6,6 +6,10 @@ Find the right eight-digit code before you search for a tender. Use a local MCP 
 
 ![School catering search showing CPV 55524000-9, its broader category and the difference between a listed code and a related code.](docs/guide.svg)
 
+## Example for translation agencies
+
+[Get the 29 December 2026 language services sample](https://github.com/KanoKeine/cpv-tender-mcp/releases/tag/language-2026-12-29) with a workbook, a CSV and separate static calendars for tender and question deadlines. Start with the Lots sheet and filter for Dutch. The sample links each lot to its original TED notice. Six notices in this snapshot list English as a submission language. The languages required for the work vary by lot. Verify updates and eligibility on the linked buyer pages.
+
 ## A first search
 
 Try this prompt in your MCP client after installation.
